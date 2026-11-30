@@ -846,3 +846,8 @@
 - 수정: `.wb>.in`(2곳). **`.in`은 '컨테이너'와 '등장 완료' 두 뜻으로 쓰이므로 후손 선택자 `X .in`을 새로 쓰지 말 것.**
 - 자동 점검(tools/audit)은 오류·넘침만 봐서 못 잡았음 → 다음 점검에 '핵심 요소 폭 검사'(#sheet·작업대 오른쪽 칸 ≥ 칸 폭의 90%) 추가할 것.
 - 방향 문서: 프로젝트 `claude/ZIPLAN_방향_2026-11-30.md`(내 건축 컬렉션·내 대지·전시실 — 자동 큐 D1~).
+
+## C1·P1 · v24b·v24c — 방 표지 줄이기 · 패널 방 재구성 (2026-12-01)
+- 방향(2026-12-01): 릴스(karam.mahaan "The Crest")처럼 해 질 녘 건물 한 채가 입구, 층마다 뜻이 있는 공간(지하 극장·공방 / 1층 로비·광장 / 2층 전시실 / 3층 작업실 / 옥상 내 공간). 문서 `claude/ZIPLAN_릴스분석_집한채입구_2026-12-01.md`, 아티팩트 "ZIPLAN 공간 계획"·"ZIPLAN 건축관 시안"(three r128 단독 페이지, 원본 /home/claude/notes/ziplan_hall_mock.html — 사이트엔 아직 안 넣음, 사용자 확인 뒤 H1).
+- **C1**(65d5239): RHERO 표지 577px+띠 117px → 표지 약 270px(하단 331px, 폰 296px). CSS `/* ===== C1 v24b */`(`.rhero …` 덮어쓰기, `.ribbonx.rroom{display:none}` — 띠 요소는 다른 모듈의 삽입 기준점이라 DOM에 남김). 글자 조립은 세션에서 처음 한 번만(`RH_ONCE`, sessionStorage `zip_asm`, 그 뒤엔 `.asm.go.now`로 바로 표시).
+- **P1**: `pnArrange()`(`/* ===== P1 v24c */`, mevo 핸들러 뒤)가 패널 작업대 `.wb[data-wb=panel]`을 표지 바로 아래로 옮기고, 그 아래 `#pnMore`(바로가기 칩 6개, data-jump) → `#mevo` → `#exAx` → `#pnLessons`(수상작 공통점) → `#pArch` → `#pnSlot` → story 순서로. 700ms 뒤 1회 + panel로 올 때마다(멱등). 매스 진화에 `#mvToPanel`(addSvgImage '매스 진화' diagram), 분해 액소에 `#exToPanel`(exRender(1100,1) → JPEG dataURL → state.images '분해 액소' render) — 넣은 뒤 작업대로 스크롤(`pnBack`). 테스트 1440·390: 순서·썸네일 0→1→2·시트 폭 888/358·다른 방 다녀와도 유지, pageerror 0.

@@ -936,6 +936,14 @@ html.is-student .plan .stl .ok{display:inline}
 .ribbonx.rroom{margin:0;height:clamp(90px,13vh,150px)}
 .ribbonx.rroom .rx span{background:linear-gradient(90deg,var(--g1),var(--g2) 50%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}
 .ribbonx.rroom .rx span.o{background:none;-webkit-text-stroke:1.5px var(--fg);color:transparent;opacity:.18}
+/* ===== P1 v24c: 패널 방 — 작업대 아래 '더 알아보기' 띠 */
+.pn-more{padding:34px 24px 6px;border-top:1px solid var(--line,rgba(127,127,127,.2));margin-top:10px}
+.pn-more-in{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.pn-more-in>b{font-size:clamp(20px,2.2vw,28px);font-weight:800;letter-spacing:-.02em}
+.pn-jump{display:flex;flex-wrap:wrap;gap:8px}
+.pn-jump a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line,rgba(127,127,127,.3));color:inherit;text-decoration:none;font-size:14px;font-weight:600}
+.pn-jump a:hover{border-color:var(--accent);color:var(--accent)}
+@media(max-width:820px){.pn-more{padding:26px 16px 4px}}
 /* ===== C1 v24b: 방 표지 줄이기 — 들어가면 본문이 바로 보이게 (약 220px 머리띠) */
 .rhero{padding:clamp(86px,11vh,104px) 24px 20px}
 .rhero .rh-bg{inset:-60% -10%;opacity:.38;filter:blur(60px) saturate(1.1)}
@@ -8902,6 +8910,26 @@ document.addEventListener('click',e=>{ if(!e.target.closest) return; const p=e.t
   if(e.target.closest('#mvSvg')) return mevoDl(false); if(e.target.closest('#mvPng')) return mevoDl(true);
   if(e.target.closest('#mvFromFlow')){ try{ const L=(typeof FW!=='undefined'&&FW.lot)||null; if(L&&L.w&&L.d){ $('#mvW').value=Math.round(L.w); $('#mvD').value=Math.round(L.d); mevoDraw(); } else alert('설계 흐름에 저장된 대지가 없어요. 설계 흐름 ① 컨셉에서 대지 크기를 먼저 넣어 주세요.'); }catch(err){} } });
 document.addEventListener('input',e=>{ if(e.target.closest&&e.target.closest('.mevo-op')) mevoDraw(); });
+/* ===== P1 v24c: 패널 방 재구성 — 작업대를 표지 바로 아래로, 만든 그림은 '패널에 넣기' ===== */
+function pnArrange(){ const v=$('#view-panel'); if(!v) return; const wb=v.querySelector(':scope > .wb[data-wb=panel]'); const rib=v.querySelector(':scope > .ribbonx.rroom')||v.querySelector(':scope > .rhero'); if(!wb||!rib) return;
+  if(rib.nextElementSibling!==wb) rib.after(wb);
+  const les=v.querySelector('.plessons'); const lsec=les&&les.closest('section'); if(lsec&&!lsec.id) lsec.id='pnLessons';
+  let more=$('#pnMore'); if(!more){ more=document.createElement('div'); more.id='pnMore'; more.className='pn-more';
+    more.innerHTML='<div class="pn-more-in"><span class="lab-k">패널 재료 · 더 알아보기</span><b>패널에 넣을 그림을 만들고, 잘 된 패널의 구조를 읽어 보세요.</b><div class="pn-jump"><a href="#panel" data-jump="mevo">매스 진화 그림 만들기</a><a href="#panel" data-jump="exAx">도면 → 분해 액소</a><a href="#panel" data-jump="pnLessons">수상작의 공통점 15</a><a href="#panel" data-jump="pArch">패널 사례 해부</a><a href="#panel" data-jump="pnSlot">여섯 장 한 세트</a><a href="#contests">공모·행사 일정</a></div></div>'; }
+  if(wb.nextElementSibling!==more) wb.after(more);
+  let ref=more; ['#mevo','#exAx'].forEach(q=>{ const e=$(q); if(e&&e.parentElement===v){ if(ref.nextElementSibling!==e) ref.after(e); ref=e; } });
+  const ma=$('#mevo .exax-act'); if(ma&&!$('#mvToPanel')) ma.insertAdjacentHTML('beforeend','<button type="button" class="btn sm" id="mvToPanel">패널에 넣기</button>');
+  const xp=$('#exPng'); if(xp&&!$('#exToPanel')) xp.insertAdjacentHTML('afterend','<button type="button" class="btn sm" id="exToPanel">패널에 넣기</button>'); }
+function pnBack(msg){ const st=$('#pStatus'); if(st) st.textContent=msg; const wb=$('#view-panel .wb[data-wb=panel]'); if(wb) wb.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'}); }
+document.addEventListener('click',async e=>{ if(!e.target.closest) return;
+  if(e.target.closest('#mvToPanel')){ try{ if(!MEVO.svg) mevoDraw(); addSvgImage('매스 진화','diagram',MEVO.svg); pnBack('매스 진화 그림이 패널에 들어갔습니다. 아래 이미지 칸에서 종류를 바꿀 수 있어요.'); }catch(err){ console.warn('mvToPanel',err); } return; }
+  const xb=e.target.closest('#exToPanel'); if(xb){ const m=$('#exMsg'); try{ xb.disabled=true; const r=await exRender(1100,1); const c=document.createElement('canvas'); c.width=r.W; c.height=r.H; const g=c.getContext('2d'); g.fillStyle='#fff'; g.fillRect(0,0,r.W,r.H); g.drawImage(r.canvas,0,0,r.W,r.H); try{ r.rd.dispose(); }catch(_){}
+      await new Promise((ok,no)=>{ const img=new Image(); img.onload=()=>{ g.drawImage(img,0,0,r.W,r.H); ok(); }; img.onerror=no; img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(r.svg); });
+      const im={name:'분해 액소',type:'render',url:c.toDataURL('image/jpeg',.88)}; const i=state.images.findIndex(x=>x.name===im.name&&!x.svg); if(i>=0) state.images[i]=im; else state.images.push(im); renderThumbs(); redraw(); pnBack('분해 액소 그림이 패널에 들어갔습니다.');
+    }catch(err){ if(m) m.textContent='먼저 예시를 열거나 도면을 올려 그림을 만든 뒤 눌러 주세요.'; }finally{ xb.disabled=false; } } });
+setTimeout(()=>{ try{ pnArrange(); }catch(e){ console.warn('pnArrange',e); } },700);
+addEventListener('hashchange',()=>setTimeout(()=>{ try{ if((location.hash||'').replace('#','').split('?')[0]==='panel') pnArrange(); }catch(e){} },120));
+
 
 document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-parch]'); if(!b) return; state.layout=b.dataset.parch; try{ syncConcepts(); redraw(); }catch(err){} const w=$('#concepts'); if(w) w.scrollIntoView({behavior:'smooth',block:'center'}); });
 document.addEventListener('click',e=>{ const f=e.target.closest('#compF [data-cf]'); if(f){ window.__compF=f.dataset.cf; $$('#compF button').forEach(b=>b.setAttribute('aria-pressed',b===f)); const c=$('#compCal'); c.dataset.done=''; drawPanelLab(); } });
