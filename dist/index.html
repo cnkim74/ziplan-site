@@ -3204,6 +3204,48 @@ body{word-break:keep-all;overflow-wrap:break-word}
 @media (pointer:coarse){#floorRows button[data-rm]{min-width:36px;min-height:36px}.zc2-q{position:relative}.zc2-q::after{content:'';position:absolute;inset:-12px}}
 /* Q28 v24: 설계 흐름 단어 분류 탭('빛' 29×30)을 폰에서 36px 이상으로 */
 @media (pointer:coarse){.fw-cats button{min-height:36px;min-width:36px}}
+/* ===== D1 v24e: 담기 · 내 컬렉션 — 하트 버튼·전시실 진행 막대·다녀왔어요 도장·작업실 '내 컬렉션' 줄 */
+.colh{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;width:38px;height:38px;border-radius:999px;background:rgba(255,255,255,.88);color:#1d1d1f;box-shadow:0 4px 14px rgba(0,0,0,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:transform .2s,background .2s,color .2s;font-size:13px;font-weight:700;line-height:1}
+.colh svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+.colh.on{color:#e5484d}.colh.on svg{fill:currentColor}.colh:hover{transform:scale(1.08)}.colh:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.colh.pop svg{animation:colPop .42s cubic-bezier(.2,1.6,.4,1)}@keyframes colPop{0%{transform:scale(.6)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
+.colh.wide{width:auto;height:auto;min-height:40px;padding:0 16px 0 12px;background:var(--card);border:1px solid var(--card-line);box-shadow:none;font-size:14px}
+.colh.wide.on{border-color:color-mix(in srgb,#e5484d 45%,var(--card-line));background:color-mix(in srgb,#e5484d 9%,var(--card))}
+.colw{position:relative;display:flex;flex-direction:column;min-width:0}.colw>.dnat-c{flex:1}
+.colw>.colh{position:absolute;right:8px;top:8px;z-index:3;width:34px;height:34px}.colw>.colh svg{width:17px;height:17px}.colw .dnat-c .ph .sg{right:48px}
+.atx-rc>.colh{position:absolute;left:10px;top:10px;z-index:3}
+.tv-ph .colstp,.colstp{position:absolute;left:10px;bottom:10px;z-index:3;display:inline-flex;align-items:center;gap:4px;padding:5px 10px 5px 8px;border-radius:999px;background:#1f7a4d;color:#fff;font-size:11.5px;font-weight:800;transform:rotate(-4deg);box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.colstp[hidden]{display:none}
+.colv{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px dashed color-mix(in srgb,#1f7a4d 55%,var(--card-line));color:#1f7a4d;font-weight:700;font-size:14px}
+.colv.on{border-style:solid;background:#1f7a4d;color:#fff}.colv:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.atx-h .colp{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;font-weight:700;opacity:.95}
+.atx-h .colp i{position:relative;flex:1;max-width:150px;height:5px;border-radius:9px;background:rgba(255,255,255,.3);overflow:hidden}.atx-h .colp i::after{content:"";position:absolute;inset:0;width:var(--p,0%);background:#fff;border-radius:9px;transition:width .5s}
+.atx-h .colp.full em{background:#fff;color:#1d1d1f;padding:1px 7px;border-radius:999px}
+.dnat-mi .act .colh.wide{order:-1;align-self:stretch}.tv-drph .colstp{top:16px;bottom:auto;left:16px}
+.mdl-c .colh{position:absolute;right:10px;top:10px;z-index:2;width:34px;height:34px}.mdl-c{position:relative}
+.colsec{max-width:1180px;margin:28px auto 8px;padding:0 24px}
+.colsec .colhd{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.colsec h2{margin:2px 0 4px;font-size:clamp(22px,3vw,30px);letter-spacing:-.02em}.colsec .colhd p{margin:0;color:var(--fg-2);font-size:14px}
+.colsec .colnums{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.colsec .colnums span{font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:999px;background:color-mix(in srgb,var(--fg) 6%,transparent)}
+.colrow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 12px;scrollbar-width:thin}
+.colt{all:unset;box-sizing:border-box;cursor:pointer;flex:none;width:168px;scroll-snap-align:start;display:flex;flex-direction:column;gap:6px}
+.colt .ph{position:relative;width:100%;aspect-ratio:3/2;border-radius:14px;overflow:hidden;background:#e9e6df center/cover no-repeat;box-shadow:0 6px 18px rgba(0,0,0,.08)}.colt .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.colt b{font-size:13.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.colt em{font-style:normal;font-size:11.5px;color:var(--fg-2)}
+.colt:focus-visible .ph{outline:2px solid var(--accent);outline-offset:2px}
+.colt .k{position:absolute;left:8px;top:8px;font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.85);color:#1d1d1f}
+.colempty{border:1px dashed var(--card-line);border-radius:18px;padding:22px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between}.colempty p{margin:0;color:var(--fg-2)}
+.colm{position:fixed;inset:0;z-index:1200;background:rgba(10,12,16,.55);display:flex;align-items:center;justify-content:center;padding:20px}.colm[hidden]{display:none}
+.colmb{width:min(980px,100%);max-height:min(86vh,900px);overflow:auto;background:var(--bg);color:var(--fg);border-radius:24px;padding:24px;box-shadow:0 30px 80px rgba(0,0,0,.35);position:relative}
+.colmb .x{position:absolute;right:14px;top:14px}.colmb h3{margin:0 0 4px;font-size:24px}.colmb .tabs{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.colmb .tabs button{all:unset;cursor:pointer;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--card-line);font-size:13.5px;font-weight:700}.colmb .tabs button[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.colmg{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}.colmg .cell{position:relative}.colmg .colt{width:100%}.colmg .cell>.colh{position:absolute;right:6px;top:6px;width:32px;height:32px}
+.colmg .mi{display:flex;flex-direction:column;gap:4px;padding:12px;border:1px solid var(--card-line);border-radius:14px;min-height:96px}.colmg .mi a{color:var(--fg);font-weight:700;font-size:13.5px;text-decoration:none}.colmg .mi span{font-size:12px;color:var(--fg-2)}
+.coltoast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:1300;background:#1d1d1f;color:#fff;padding:10px 16px;border-radius:999px;font-size:13.5px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;display:flex;gap:10px;align-items:center;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:calc(100vw - 32px)}
+.coltoast span{white-space:nowrap}.coltoast{width:max-content}
+.coltoast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}.coltoast a{color:#7cc5ff;font-weight:800;text-decoration:none;white-space:nowrap}
+html.hasTab .coltoast{bottom:calc(84px + env(safe-area-inset-bottom))}
+@media(max-width:640px){.colsec{padding:0 16px}.colt{width:142px}.colmb{padding:18px;border-radius:20px}.colmg{grid-template-columns:repeat(2,1fr);gap:10px}}
+@media(prefers-reduced-motion:reduce){.colh.pop svg{animation:none}.atx-h .colp i::after{transition:none}}
 @media (max-width:820px){.zbc>div{top:8px;padding:0 16px}.zbc ol{font-size:12px;flex-wrap:nowrap;white-space:nowrap;overflow:hidden}.zbc .g,.zbc .gl{display:none}.zbc li+li::before{margin:0 6px}}
 .znext{max-width:1080px;margin:56px auto 64px;padding:0 20px}
 .znext h2{font-size:15px;font-weight:800;color:var(--fg-2,#6e6e73);margin:0 0 12px;letter-spacing:.02em}
@@ -15032,6 +15074,88 @@ function zDeep(){ const m=/^#(atlas|travel|ask|dna)\?(.*)$/.exec(location.hash||
   else { const sl=(q.get('q')||'').trim(); run(()=>{ zcOpen(true); const t=$('[data-zt="ask"]'); if(t) t.click(); if(!sl) return; if(!ZDEEP_SL) ZDEEP_SL=kbSlugs(KB2); const i=ZDEEP_SL.indexOf(sl);
       if(i<0){ zcAsk(sl.replace(/-/g,' ')); return; } const k=KB2[i]; ZC.log.push({r:'u',h:esc(kbTopic(k))}); zcPush({h:k[1],go:k[2]?[[k[2],k[3]]]:null}); }); }
 }
+/* ===== D1 v24e: 담기 · 내 컬렉션 =====
+   COL = {b:{건물 id:담은 시각}, t:{여행지 id:시각}, m:{참고 자료 id:시각}, v:{다녀온 여행지 id:시각}, u:마지막 변경}
+   이 기기 localStorage 'zip_col' + 로그인(회원 서버)이면 프로젝트 저장(snap2().col)에 같이 실려 계정으로. 다른 기기에서 프로젝트를 열면 더 최근 것(u)을 씀.
+   하트: [data-colt="b:<id>"|"t:<id>"|"m:<id>"] · 도장: [data-colv="<여행지 id>"] · 작업실 위 '내 컬렉션' 줄 #colSec · 모두 보기 모달 #colM */
+const COL_K='zip_col', COL_TYPES={b:'건물',t:'여행지',m:'자료'};
+function colLoad(){ const d=lsGet(COL_K,null)||{}; const o=x=>(x&&typeof x==='object'&&!Array.isArray(x))?x:{}; return {b:o(d.b),t:o(d.t),m:o(d.m),v:o(d.v),u:+d.u||0}; }
+let COL=colLoad();
+const colHas=(k,id)=>!!(COL[k]&&COL[k][id]);
+const COL_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.2-9.3C1.7 8.1 3.6 4.8 7 4.6c2-.1 3.6 1 5 2.8 1.4-1.8 3-2.9 5-2.8 3.4.2 5.3 3.5 4.2 6.6-1.7 4.7-9.2 9.3-9.2 9.3z"/></svg>';
+function colBtn(k,id,wide){ const on=colHas(k,id); return `<button type="button" class="colh${wide?' wide':''}${on?' on':''}" data-colt="${k}:${esc(id)}" aria-pressed="${on}" aria-label="${on?'내 컬렉션에서 빼기':'내 컬렉션에 담기'}" title="${on?'담음 — 다시 누르면 빼기':'내 컬렉션에 담기'}">${COL_SVG}${wide?`<span>${on?'담았어요':'담기'}</span>`:''}</button>`; }
+function colVBtn(id){ const on=colHas('v',id); return `<button type="button" class="colv${on?' on':''}" data-colv="${esc(id)}" aria-pressed="${on}">${on?'✓ 다녀왔어요':'다녀왔어요 도장'}</button>`; }
+const colStamp=id=>`<span class="colstp" data-colstamp="${esc(id)}"${colHas('v',id)?'':' hidden'}>✓ 다녀옴</span>`;
+function colSave(){ COL.u=Date.now(); lsSet(COL_K,COL); try{ if(sb&&acct&&acct.mode==='server') touch(); }catch(e){} }
+function colToast(msg,link){ let t=$('#colToast'); if(!t){ t=document.createElement('div'); t.id='colToast'; t.className='coltoast'; t.setAttribute('role','status'); t.setAttribute('aria-live','polite'); document.body.appendChild(t); }
+  t.innerHTML=`<span>${esc(msg)}</span>${link?`<a href="#studio" data-colgo>내 컬렉션 보기 ›</a>`:''}`; t.classList.add('on'); clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove('on'),2600); }
+function colToggle(k,id,el){ if(!COL[k]) return; const on=!COL[k][id]; if(on) COL[k][id]=Date.now(); else delete COL[k][id]; colSave(); colPaint();
+  if(el&&on&&el.classList.contains('colh')){ el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop'); }
+  if(k==='v') colToast(on?'다녀온 곳에 도장을 찍었어요':'도장을 지웠어요',on); else colToast(on?`내 컬렉션에 담았어요 · ${COL_TYPES[k]} ${Object.keys(COL[k]).length}`:'내 컬렉션에서 뺐어요',on);
+  try{ if(location.hash==='#studio') colSecRender(); if(!$("#colM")?.hidden) colModalRender(); }catch(e){} }
+/* 화면에 있는 하트·도장·진행 막대를 한 번에 맞춤 */
+function colPaint(){ document.querySelectorAll('[data-colt]').forEach(b=>{ const [k,id]=b.dataset.colt.split(/:(.+)/); const on=colHas(k,id); b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); b.setAttribute('aria-label',on?'내 컬렉션에서 빼기':'내 컬렉션에 담기'); b.title=on?'담음 — 다시 누르면 빼기':'내 컬렉션에 담기'; const s=b.querySelector('span'); if(s) s.textContent=on?'담았어요':'담기'; });
+  document.querySelectorAll('[data-colv]').forEach(b=>{ const on=colHas('v',b.dataset.colv); b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); b.textContent=on?'✓ 다녀왔어요':'다녀왔어요 도장'; });
+  document.querySelectorAll('[data-colstamp]').forEach(s=>s.hidden=!colHas('v',s.dataset.colstamp)); colHalls(); }
+/* 전시실 타일: 정교 모형 중 담은 수 n/N */
+function colHalls(){ document.querySelectorAll('.atx-h[data-athall]').forEach(t=>{ const H=AT_HALLS.find(h=>h.k===t.dataset.athall); if(!H) return; const ids=H.ids.filter(id=>BSIG[id]&&BLD_BY[id]); const n=ids.filter(id=>colHas('b',id)).length, N=ids.length;
+  let p=t.querySelector('.colp'); if(!p){ p=document.createElement('span'); p.className='colp'; const nn=t.querySelector('.n'); if(nn) nn.after(p); else t.appendChild(p); }
+  p.classList.toggle('full',N>0&&n>=N); p.innerHTML=`<i style="--p:${N?Math.round(n/N*100):0}%"></i><em>${n}/${N} 모음</em>`; p.setAttribute('aria-label',`이 방 ${N}채 중 ${n}채 담음`); }); }
+document.addEventListener('click',e=>{ if(!e.target.closest) return; const h=e.target.closest('[data-colt]'); if(h){ e.preventDefault(); e.stopPropagation(); const [k,id]=h.dataset.colt.split(/:(.+)/); colToggle(k,id,h); return; }
+  const v=e.target.closest('[data-colv]'); if(v){ e.preventDefault(); e.stopPropagation(); colToggle('v',v.dataset.colv,v); return; }
+  const o=e.target.closest('[data-colopen]'); if(o){ e.preventDefault(); e.stopPropagation(); const [k,id]=o.dataset.colopen.split(/:(.+)/); colOpen(k,id); return; }
+  if(e.target.closest('[data-colall]')){ e.preventDefault(); colModal(true); return; }
+  if(e.target.closest('[data-colmx]')||e.target.id==='colM'){ colModal(false); return; }
+  const tb=e.target.closest('[data-coltab]'); if(tb){ COLM.tab=tb.dataset.coltab; colModalRender(); return; }
+  if(e.target.closest('[data-colgo]')){ const t=$('#colToast'); if(t) t.classList.remove('on'); try{ bldClose(); }catch(x){} try{ tDetailClose(); }catch(x){} } },true);
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&$('#colM')&&!$('#colM').hidden) colModal(false); });
+function colOpen(k,id){ colModal(false);
+  if(k==='b'){ try{ bldOpen(id); }catch(e){ location.hash='atlas'; setTimeout(()=>{ try{ bldOpen(id); }catch(x){} },500); } return; }
+  if(k==='t'){ if(location.hash!=='#travel'){ location.hash='travel'; setTimeout(()=>{ try{ tDetail(id); }catch(x){} },500); } else tDetail(id); return; }
+  if(k==='m'){ const it=mdItems().find(x=>x.id===id); if(it) window.open(it.url,'_blank','noopener'); } }
+/* 썸네일: 정교 모형 그림 → 사진 → 가벼운 그림 */
+function colThumb(k,id){ if(k==='b'){ const b=BLD_BY[id]; if(!b) return ''; const u=sigTh(id,1)||bldImg(b,500); return u?`<img src="${u}" alt="" loading="lazy" decoding="async">`:bldIll(b); }
+  if(k==='t'){ const p=TPL.find(x=>x.id===id); if(!p) return ''; return PH[id]?phImg(id,640,'',p.n):`<div class="tv-art">${CTHUMB.kind(p.sh,1)}</div>`; } return ''; }
+function colList(k){ return Object.entries(COL[k]||{}).sort((a,b)=>b[1]-a[1]).map(x=>x[0]).filter(id=>k==='b'?BLD_BY[id]:k==='t'?TPL.some(p=>p.id===id):mdItems().some(i=>i.id===id)); }
+function colTile(k,id){ if(k==='b'){ const b=BLD_BY[id]; return `<button type="button" class="colt" data-colopen="b:${esc(id)}"><span class="ph">${colThumb('b',id)}${BSIG[id]?'<span class="k">3D</span>':''}</span><b>${esc(b.name)}</b><em>${esc(bldCountry(b))} · ${esc(String(b.year))}</em></button>`; }
+  const p=TPL.find(x=>x.id===id); return `<button type="button" class="colt" data-colopen="t:${esc(id)}"><span class="ph">${colThumb('t',id)}${colStamp(id)}</span><b>${esc(p.n)}</b><em>${esc(TREG[p.r][0])}</em></button>`; }
+function colSecRender(){ const v=$('#view-studio'); if(!v) return; let s=$('#colSec'); if(!s){ s=document.createElement('section'); s.id='colSec'; s.className='colsec'; s.setAttribute('aria-label','내 컬렉션'); const a=v.querySelector('.sthero'); if(a) a.before(s); else v.appendChild(s); }
+  const B=colList('b'), T=colList('t'), M=colList('m'), V=Object.keys(COL.v).filter(id=>TPL.some(p=>p.id===id));
+  const halls=AT_HALLS.map(h=>{ const ids=h.ids.filter(id=>BSIG[id]&&BLD_BY[id]); return {h,n:ids.filter(id=>colHas('b',id)).length,N:ids.length}; }).filter(x=>x.n).sort((a,b)=>b.n/b.N-a.n/a.N);
+  const tiles=B.slice(0,14).map(id=>colTile('b',id)).concat(T.slice(0,8).map(id=>colTile('t',id)));
+  s.innerHTML=`<div class="colhd"><div><span class="lab-k">MY COLLECTION</span><h2>내 컬렉션</h2><p>아틀라스·건축 여행·자료실에서 ♡를 누르면 여기에 모여요.</p>
+    <div class="colnums"><span>건물 ${B.length}</span><span>여행지 ${T.length}</span><span>다녀온 곳 ${V.length}</span><span>자료 ${M.length}</span>${halls[0]?`<span>가장 많이 모은 방 · ${esc(halls[0].h.n)} ${halls[0].n}/${halls[0].N}</span>`:''}</div></div>
+    ${B.length+T.length+M.length+V.length?`<button type="button" class="btn sec sm" data-colall>모두 보기</button>`:''}</div>
+   ${tiles.length?`<div class="colrow">${tiles.join('')}</div>`:`<div class="colempty"><p>아직 담은 것이 없어요. 마음에 드는 건물과 여행지를 ♡로 모아 보세요.</p><div><a class="btn sm" href="#atlas">아틀라스 둘러보기</a> <a class="btn sec sm" href="#travel">건축 여행</a></div></div>`}`; }
+const COLM={tab:'b'};
+function colModal(on){ let m=$('#colM'); if(!on){ if(m&&!m.hidden){ m.hidden=true; document.documentElement.classList.remove('dnat-lock'); } return; }
+  if(!m){ m=document.createElement('div'); m.id='colM'; m.className='colm'; m.setAttribute('role','dialog'); m.setAttribute('aria-modal','true'); m.setAttribute('aria-label','내 컬렉션'); m.hidden=true; document.body.appendChild(m); }
+  m.hidden=false; document.documentElement.classList.add('dnat-lock'); colModalRender(); setTimeout(()=>m.querySelector('.x')?.focus({preventScroll:true}),30); }
+function colModalRender(){ const m=$('#colM'); if(!m||m.hidden) return; const k=COLM.tab; const L=k==='v'?Object.keys(COL.v).filter(id=>TPL.some(p=>p.id===id)):colList(k);
+  const cells=k==='m'?L.map(id=>{ const i=mdItems().find(x=>x.id===id); const kd=(MD_KIND[i.kind]||[''])[0]; return `<div class="cell"><div class="mi"><span>${esc(kd)} · ${esc(i.by)}</span><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)} ↗</a></div>${colBtn('m',id)}</div>`; }).join('')
+    :L.map(id=>`<div class="cell">${colTile(k==='v'?'t':k,id)}${k==='v'?'':colBtn(k,id)}</div>`).join('');
+  const n=x=>x==='v'?Object.keys(COL.v).length:colList(x).length;
+  m.innerHTML=`<div class="colmb"><button type="button" class="btn sec sm x" data-colmx aria-label="닫기">✕</button><h3>내 컬렉션</h3><p class="muted">이 기기에 저장돼요${(sb&&acct&&acct.mode==='server')?' · 로그인 중이라 계정에도 함께 저장돼요':' · 로그인하면 계정에도 저장돼요'}.</p>
+   <div class="tabs" role="group" aria-label="종류">${[['b','건물'],['t','여행지'],['v','다녀온 곳'],['m','자료']].map(([x,l])=>`<button type="button" data-coltab="${x}" aria-pressed="${x===k}">${l} ${n(x)}</button>`).join('')}</div>
+   ${cells?`<div class="colmg">${cells}</div>`:`<p class="muted">아직 없어요. ${k==='b'?'<a href="#atlas" data-colmx>아틀라스</a>에서 ♡를 눌러 담아 보세요.':k==='m'?'<a href="#library" data-colmx>자료실</a>의 책·영상 카드에서 ♡를 눌러 보세요.':'<a href="#travel" data-colmx>건축 여행</a>에서 여행지를 열어 담거나 도장을 찍어 보세요.'}</p>`}</div>`; }
+/* 기존 화면에 붙이기 — 함수를 감싸 결과에 하트를 더함 */
+{ const o=bldOpen; bldOpen=function(id){ o(id); try{ const a=$('#dnatM .dnat-mi .act'); if(a&&BLD_BY[id]) a.insertAdjacentHTML('afterbegin',colBtn('b',id,1)); }catch(e){ console.warn('col',e); } }; }
+{ const o=atRoomRender; atRoomRender=function(k){ o(k); try{ $$('#atRoom .atx-rc[data-bld]').forEach(c=>{ if(!c.querySelector('.colh')) c.insertAdjacentHTML('beforeend',colBtn('b',c.dataset.bld)); }); }catch(e){ console.warn('col',e); } }; }
+{ const o=atSpotRender; atSpotRender=function(){ o(); try{ const a=$('#atSpotInfo .act'), id=atSpotOrder()[ATX.i]; if(a&&id&&!a.querySelector('.colh')) a.insertAdjacentHTML('afterbegin',colBtn('b',id,1)); }catch(e){ console.warn('col',e); } }; }
+{ const o=atPageInit; atPageInit=function(){ o(); try{ colHalls(); }catch(e){ console.warn('col',e); } }; }
+{ const o=dnAtlasRender; dnAtlasRender=function(){ o(); try{ $$('#dnatG > .dnat-c[data-bld]').forEach(c=>{ const w=document.createElement('div'); w.className='colw'; c.before(w); w.appendChild(c); w.insertAdjacentHTML('beforeend',colBtn('b',c.dataset.bld)); }); }catch(e){ console.warn('col',e); } }; }
+{ const o=tDetail; tDetail=function(id){ o(id); try{ const a=$('#tvDrawer .tv-dract'); if(a&&TPL.some(p=>p.id===id)){ a.insertAdjacentHTML('afterbegin',colBtn('t',id,1)+colVBtn(id)); const ph=$('#tvDrawer .tv-drph'); if(ph) ph.insertAdjacentHTML('beforeend',colStamp(id)); } }catch(e){ console.warn('col',e); } }; }
+{ const o=tCard; tCard=function(p,i,feat){ let s=o(p,i,feat); try{ s=s.replace('<div class="tv-act">','<div class="tv-act">'+colBtn('t',p.id)).replace('<span class="tv-kd">',colStamp(p.id)+'<span class="tv-kd">'); }catch(e){} return s; }; }
+{ const o=mdCard; mdCard=function(i){ let s=o(i); try{ if(i&&i.id) s=s.replace('<article class="mdl-c">','<article class="mdl-c">'+colBtn('m',i.id)); }catch(e){} return s; }; }
+{ const o=renderStudio; renderStudio=function(){ o(); try{ colSecRender(); }catch(e){ console.warn('col',e); } }; }
+/* 계정: 프로젝트 저장에 실어 보내고, 열 때 더 최근 것을 받음 */
+{ const o=snap2; snap2=function(){ const s=o(); s.col=COL; return s; }; }
+{ const o=openProject; openProject=async function(id){ await o(id); try{ const d=lsGet('zip_p_'+id,null); const c=d&&d.col; if(c&&typeof c==='object'&&(+c.u||0)>COL.u){ COL={b:c.b||{},t:c.t||{},m:c.m||{},v:c.v||{},u:+c.u}; lsSet(COL_K,COL); colPaint(); if(location.hash==='#studio') colSecRender(); } }catch(e){ console.warn('col',e); } }; }
+window.addEventListener('storage',e=>{ if(e.key===COL_K){ COL=colLoad(); colPaint(); } });
+window.__col={get COL(){ return COL; },colToggle,colPaint,colSecRender,colModal};
+try{ if(window.__atlas) window.__atlas.bldOpen=bldOpen; }catch(e){}
+/* 이미 그려진 목록(자료실·여행 카드)은 감싼 함수로 다시 그림 */
+setTimeout(()=>{ try{ const c=document.querySelector('#mdLib [data-mdc][aria-pressed="true"]'); if(c) c.click(); }catch(e){} try{ if($('#tvList')&&$('#tvList').children.length) tList(); }catch(e){} try{ colHalls(); }catch(e){} },0);
 setTimeout(()=>{ try{ homeV17Init(); }catch(e){ console.warn('home v17',e); } },0);
 })();
 </script>

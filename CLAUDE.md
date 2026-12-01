@@ -856,3 +856,12 @@
 - `tools/audit/sweep_all.js`에 작업대 방(site·concept·drawing·model·panel) 레이아웃 검사 추가(사이트 코드 변경 없음): 끝까지 스크롤한 뒤 ① `.wb .two`의 각 칸이 grid 칸 폭의 90% 이상 ② 칸 안 바로 아래 블록이 칸 안쪽 폭(패딩 뺀)의 90% 이상 ③ `#sheet`가 제 칸의 90% 이상 ④ 주 도구(`WB_MAIN`: #siteBox svg · #clV3 canvas · #zBox svg · #massBox svg · #sheet)가 100×100px 이상 보이는지. 실패는 errors에 `layout`으로 들어가고 stderr에 'layout 검사: N건 실패', 종료 코드 1. 결과마다 `layout.info`(칸 폭/트랙 폭, 주 도구 크기).
 - 음성 테스트: `WB_BREAK=1`이면 B1 버그 CSS(`.wb .in{max-width:1180px;margin:0 auto}`)를 넣어 돌림 → 1440에서 대지 578/772·도면 334/772·모형 468/772·패널 2/772 + #sheet 2×3, 390에서 패널 2/358을 잡음(7건). 정상 빌드는 1440·390 모두 통과(칸 380/888, #sheet 888×1257·358×507).
 - 사용: `cd dist && python3 -m http.server 8871` 후 `ROUTES=site,concept,drawing,model,panel node ../tools/audit/sweep_all.js 8871 <outdir> 1440,390`. three.min.js는 `tools/sig/`에(gitignore, `npm pack three@0.128.0`).
+
+## D1 · v24e — 담기 · 내 컬렉션 (2026-12-02)
+- 방향 문서(`claude/ZIPLAN_방향_2026-11-30.md`) 4장 D1. 코드 `/* ===== D1 v24e: 담기 · 내 컬렉션` — 메인 IIFE 끝(`homeV17Init` setTimeout 바로 앞), CSS `/* ===== D1 v24e */`(Q28 CSS 바로 뒤). 전역 접두어 `col`/`COL`(기존 colMat·colG·colH·colS·colW·colLine·colArea와 겹치지 않게 함수 이름 확인함).
+- 저장: localStorage `zip_col` = `{b:{건물 id:시각}, t:{여행지}, m:{참고 자료}, v:{다녀온 여행지}, u:마지막 변경}`. 회원 서버 로그인이면 `touch()` → 프로젝트 저장 `snap2().col`에 실려 계정으로, `openProject`가 받은 `col.u`가 더 최근이면 바꿔 씀(합치지 않음 — 지운 것이 되살아나지 않게). 비로그인은 이 기기만(프로젝트를 만들지 않음).
+- 붙인 곳(기존 함수를 감싸서): `bldOpen`(모달 '담기' 큰 버튼) · `atRoomRender`(전시실 카드 왼쪽 위 ♡ — 오른쪽 위는 '↻ 모형' 배지) · `atSpotRender`(오늘의 명작) · `atPageInit`→`colHalls()`(전시실 타일 "n/N 모음" 막대, 정교 모형 기준) · `dnAtlasRender`(전체 그리드 카드는 `<button>`이라 `.colw` div로 감싸 옆에 ♡ — 버튼 안 버튼 금지) · `tDetail`(서랍 '담기'·'다녀왔어요 도장'·사진 위 도장) · `tCard`(♡ + 다녀옴 도장) · `mdCard`(자료실 카드 ♡) · `renderStudio`(작업실 `.sthero` 위 `#colSec` '내 컬렉션' 줄: 개수·가장 많이 모은 방·썸네일 레일 → 누르면 bldOpen/tDetail, '모두 보기' 모달 `#colM` 탭 건물/여행지/다녀온 곳/자료). `snap2`·`openProject`도 감쌈. 처음 그려진 자료실·여행 목록은 감싼 뒤 한 번 다시 그림.
+- 클릭은 document capture 단계에서 `[data-colt="b|t|m:<id>"]`·`[data-colv]`·`[data-colopen]`·`[data-colall]` 처리 후 stopPropagation(카드 클릭으로 모달이 같이 열리지 않게). 토스트 `#colToast`(role=status). 디버그 `window.__col`, `window.__atlas.bldOpen`은 감싼 것으로 바꿔 둠.
+- 썸네일: 정교 모형 작은 그림(`sigTh(id,1)`) → 사진(`bldImg`) → `bldIll` SVG. WebGL 안 씀.
+- 테스트(세션 스크래치 tcol.js, 1440·390): 전시실 ♡ 2 → 타일 2/30, 그리드 ♡, 모달 담기/빼기, 여행 서랍 담기·도장 → 카드 도장, 자료실 ♡, 작업실 줄·모두 보기·썸네일로 모달, 새로고침 뒤 유지, 빼면 1/30, pageerror 0, 가로 넘침 0.
+- 남은 것: 광장·남의 컬렉션 구경(D5, plaza.sql 필요), 내 공간 3D(D2 🔒), 공유 카드(D3).
