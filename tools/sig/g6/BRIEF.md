@@ -67,3 +67,13 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 팀 C(역사 목조·석조): borgund 보르군 스타브 교회 · kairouan 카이로우안 대모스크 · yakushiji 야쿠시지(동탑·서탑·금당) · toshodaiji 도쇼다이지(금당 중심)
 - 참고 항목: Q21·Q23·Q24의 최신 항목(`amienscath`·`crownhall`·`galata`·`sanjusangendo`·`umayyad`·`barbican` 등)과 보고서 `tools/sig/g6/`·`tools/sig/g6b/`·`tools/sig/k7/`.
 - 시간 예산 약 2시간. 렌더 서버 8861은 이미 떠 있음(PID 파일 /home/claude/work/srv.pid — 건드리지 말 것).
+
+## 9. G8 — Q29 (2026-12-03) 메모
+- 작업 폴더 `/home/claude/work/g8/<팀>/`, 패치 `/home/claude/work/g8/<팀>.js`, 보고서 `/home/claude/work/g8/<팀>_report.md` (3절 g6 경로를 g8로).
+- 렌더: `/home/claude/work/render.sh /home/claude/work/g8/<팀>.js <ids> thumb,eye,aerial,jiteye,jitaerial /home/claude/work/g8/<팀>/out/r1-` (prefix는 절대 경로). 서버 8861(PID 파일 /home/claude/work/srv.pid)은 건드리지 말 것.
+- 팀 A(고대·비잔틴·신고전): epidaurus 에피다우로스 극장 · erechtheion 에렉테이온 · sanvitaleravenna 산비탈레 성당 · altesmuseum 알테스 무제움
+- 팀 B(18~20세기 초): royalcrescentbath 로열 크레센트 · stegenevieve 생트주느비에브 도서관 · moletorino 몰레 안토넬리아나 · fagusalfeld 파구스 공장
+- 팀 C(현대): markthal 마르크탈 · kkl 루체른 문화컨벤션센터 · eden 이든 프로젝트 · trellicklon 트렐릭 타워
+- 참고 항목: Q26·Q27 최신(`secession`·`looshaus`·`lakeshore`·`kairouan`·`yakushiji`·`lgartscenter`·`f1963`)과 보고서 `tools/sig/g7/`·`tools/sig/k8/`(공용 블록 common.js 요령·TDZ 주의).
+- 주의: `for(const [x,z,w,d] of [[…d…]])`처럼 반복 변수와 같은 이름을 배열 식에 쓰면 TDZ — pgBuild가 경고로 삼켜 뒤 코드만 빠진다. 각 항목은 줄 머리 공백 1칸(` id:{dims`).
+- 시간 예산 약 2시간. 완성한 것만 패치에.

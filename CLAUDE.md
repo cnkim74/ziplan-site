@@ -865,3 +865,10 @@
 - 썸네일: 정교 모형 작은 그림(`sigTh(id,1)`) → 사진(`bldImg`) → `bldIll` SVG. WebGL 안 씀.
 - 테스트(세션 스크래치 tcol.js, 1440·390): 전시실 ♡ 2 → 타일 2/30, 그리드 ♡, 모달 담기/빼기, 여행 서랍 담기·도장 → 카드 도장, 자료실 ♡, 작업실 줄·모두 보기·썸네일로 모달, 새로고침 뒤 유지, 빼면 1/30, pageerror 0, 가로 넘침 0.
 - 남은 것: 광장·남의 컬렉션 구경(D5, plaza.sql 필요), 내 공간 3D(D2 🔒), 공유 카드(D3).
+
+## Q29 · v24f — 세계 정교 모형 8차 G8 (2026-12-03)
+- **정교 모형 +12 → 513채**(서브에이전트 3조, 브리프 `tools/sig/g6/BRIEF.md` 9절, 보고서 `tools/sig/g8/{A,B,C}_report.md`): 고대·비잔틴·신고전 epidaurus 에피다우로스 극장·erechtheion 에렉테이온·sanvitaleravenna 산비탈레 성당·altesmuseum 알테스 무제움 / 18~20세기 초 royalcrescentbath 로열 크레센트(기둥 114·30채)·stegenevieve 생트주느비에브 도서관(층 펼치기로 열람실)·moletorino 몰레 안토넬리아나(167.5 m)·fagusalfeld 파구스 공장 / 현대 markthal 마르크탈(벽화는 일반 색 무늬로 대신)·kkl 루체른 KKL·eden 이든 프로젝트(돔 8)·trellicklon 트렐릭 타워. 모두 'town' + eye·thumb 힌트, 추정은 build `// 추정:`.
+- 전시실: ancient +1(에피다우로스), temple +2(에렉테이온·산비탈레), palace +2(알테스·로열 크레센트), master +2(생트주느비에브·파구스), sky +2(몰레·트렐릭), icons +2(마르크탈·KKL), poetic +1(이든). '501채'→'513채'(crit.html·build_public.py·licenses.html), og/atlas.jpg 다시 찍음, `SIG_TH_V='20261203'`, 썸네일 12장(원본+작은).
+- BLD 정정: 파구스 연도 '1911~1913'(본관; 원래 평면은 에두아르트 베르너, 그로피우스·마이어는 정면 재설계 — 보고서). 갈림(그대로): 에렉테이온 설계자 '므네시클레스 (추정)'(필로클레스설), 산비탈레 착공 526/527, 생트주느비에브 공사 1838/1843~1850.
+- 자평 상: 에피다우로스 / 중: KKL(지붕 윤곽·세 동 외관 자료 부족) / 나머지 중상. jit 최대 559(에피다우로스 객석 가는 선 앨리어싱).
+- 메모: 이번 세션은 저장소 루트에서 8861, dist에서 8871 서버. `tools/sig/three.min.js`는 세션마다 `npm pack three@0.128.0`. 렌더 래퍼 `/home/claude/work/render.sh`는 `cd tools/sig && node t.js`(세마포어 lockA/lockB).
