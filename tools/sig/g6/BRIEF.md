@@ -77,3 +77,13 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 참고 항목: Q26·Q27 최신(`secession`·`looshaus`·`lakeshore`·`kairouan`·`yakushiji`·`lgartscenter`·`f1963`)과 보고서 `tools/sig/g7/`·`tools/sig/k8/`(공용 블록 common.js 요령·TDZ 주의).
 - 주의: `for(const [x,z,w,d] of [[…d…]])`처럼 반복 변수와 같은 이름을 배열 식에 쓰면 TDZ — pgBuild가 경고로 삼켜 뒤 코드만 빠진다. 각 항목은 줄 머리 공백 1칸(` id:{dims`).
 - 시간 예산 약 2시간. 완성한 것만 패치에.
+
+## 10. G9 — Q32 (2026-12-06) 메모
+- 작업 폴더 `/home/claude/work/g9/<팀>/`, 패치 `/home/claude/work/g9/<팀>.js`, 보고서 `/home/claude/work/g9/<팀>_report.md` (3절 g6 경로를 g9로).
+- 렌더: `/home/claude/work/render.sh /home/claude/work/g9/<팀>.js <ids> thumb,eye,aerial,jiteye,jitaerial /home/claude/work/g9/<팀>/out/r1-` (prefix는 절대 경로). 서버 8861(PID 파일 /home/claude/work/srv.pid)은 건드리지 말 것.
+- 팀 A(르네상스·바로크·고딕): innocentifi 오스페달레 델리 인노첸티 · santivo 산티보 알라 사피엔차 · reims 랭스 대성당 · karlskirchevie 카를 성당(빈)
+- 팀 B(근대·미국): aegturbine AEG 터빈 공장 · guarantybuf 개런티 빌딩 · beinecke 바이네키 희귀본 도서관 · bostoncityhall 보스턴 시청
+- 팀 C(현대 고층·구조): hearsttower 허스트 타워 · cocoon 모드 가쿠엔 코쿤 타워 · shukhovtower 슈호프 타워 · rochetower 로슈 타워(바젤, Bau 1)
+- 참고 항목: Q29·Q30 최신(`epidaurus`·`altesmuseum`·`royalcrescentbath`·`fagusalfeld`·`moletorino`·`trellicklon`·`markthal`·`oiltank`)과 보고서 `tools/sig/g8/`·`tools/sig/k9/`, 이전 `tools/sig/g7/`.
+- 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김).
+- 시간 예산 약 2시간. 완성한 것만 패치에.
