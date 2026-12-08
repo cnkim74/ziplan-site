@@ -87,3 +87,13 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 참고 항목: Q29·Q30 최신(`epidaurus`·`altesmuseum`·`royalcrescentbath`·`fagusalfeld`·`moletorino`·`trellicklon`·`markthal`·`oiltank`)과 보고서 `tools/sig/g8/`·`tools/sig/k9/`, 이전 `tools/sig/g7/`.
 - 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김).
 - 시간 예산 약 2시간. 완성한 것만 패치에.
+
+## 11. G10 — Q35 (2026-12-09) 메모
+- 작업 폴더 `/home/claude/work/g10/<팀>/`, 패치 `/home/claude/work/g10/<팀>.js`, 보고서 `/home/claude/work/g10/<팀>_report.md` (3절 g6 경로를 g10으로).
+- 렌더: `/home/claude/work/render.sh /home/claude/work/g10/<팀>.js <ids> thumb,eye,aerial,jiteye,jitaerial /home/claude/work/g10/<팀>/out/r1-` (prefix는 절대 경로). 서버 8861(PID 파일 /home/claude/work/srv.pid)은 건드리지 말 것.
+- 팀 A(유럽 중세·고전): aachencath 아헨 대성당(팔각 궁정 예배당+고딕 성가대석·서쪽 탑) · speyercath 슈파이어 대성당(로마네스크 탑 4·돔 2) · banquetinglon 뱅퀴팅 하우스(화이트홀) · rijksams 레이크스 미술관(카위퍼스, 가운데 통로)
+- 팀 B(근현대): coventrycath 코번트리 대성당(옛 성당 폐허 + 새 성당·톱니 측벽·첨탑) · oodi 오디 헬싱키 중앙도서관(나무 물결·3층 유리 '책 천국') · copenhill 코펜힐(경사 옥상 스키장·굴뚝) · whitney 휘트니 미술관(하이라인 옆 계단식 테라스)
+- 팀 C(아시아 목조·석조): foguang 불광사 동대전(당 857, 7칸 사아정) · hikone 히코네성 천수(3층·박공 장식) · anji 안제교(오픈 스팬드럴 석조 아치 37 m) · ananda 아난다 사원(바간, 십자형 평면·시카라)
+- 참고 항목: Q32·Q33 최신(`reims`·`karlskirchevie`·`beinecke`·`bostoncityhall`·`hearsttower`·`jikjisa`·`yeongdobr`·`daegustadium`)과 보고서 `tools/sig/g9/`·`tools/sig/k10/`, 이전 `tools/sig/g8/`·`tools/sig/g7/`.
+- 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면.
+- 시간 예산 약 2시간. 완성한 것만 패치에.
