@@ -97,3 +97,13 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 참고 항목: Q32·Q33 최신(`reims`·`karlskirchevie`·`beinecke`·`bostoncityhall`·`hearsttower`·`jikjisa`·`yeongdobr`·`daegustadium`)과 보고서 `tools/sig/g9/`·`tools/sig/k10/`, 이전 `tools/sig/g8/`·`tools/sig/g7/`.
 - 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면.
 - 시간 예산 약 2시간. 완성한 것만 패치에.
+
+## 12. G11 — Q38 (2026-12-12) 메모
+- 작업 폴더 `/home/claude/work/g11/<팀>/`, 패치 `/home/claude/work/g11/<팀>.js`, 보고서 `/home/claude/work/g11/<팀>_report.md` (3절 g6 경로를 g11로).
+- 렌더: `/home/claude/work/render.sh /home/claude/work/g11/<팀>.js <ids> thumb,eye,aerial,jiteye,jitaerial /home/claude/work/g11/<팀>/out/r1-` (prefix는 절대 경로). 서버 8861(PID 파일 /home/claude/work/srv.pid)은 건드리지 말 것.
+- 팀 A(유럽 중세·근세): stvituspraha 성 비투스 대성당(프라하성) · charlesbridge 카를교(블타바강, 교탑 2) · sanminiatofi 산미니아토 알 몬테(피렌체, 흰·녹색 대리석 정면) · jeronimos 제로니무스 수도원(리스본, 마누엘 양식 긴 남쪽 정면)
+- 팀 B(근현대 거장): stockholmlib 스톡홀름 시립도서관(아스플룬드, 원통 열람실) · torontocityhall 토론토 시청(레벨, 곡면 두 탑 + 원반 의회장) · mitchapel MIT 채플(사리넨, 벽돌 원통·해자) · palazzettoroma 팔라체토 델로 스포르트(네르비, 리브 돔·Y자 버팀대)
+- 팀 C(아시아): jantar 잔타르 만타르(자이푸르, 삼라트 얀트라 등 천문 기구) · nyatapola 냐타폴라 사원(박타푸르, 5층 지붕·5단 기단) · coveredbridge 내원교(호이안, 지붕 있는 다리) · matsue 마쓰에성 천수(검은 판벽·망루형)
+- 참고 항목: Q35·Q36 최신(`aachencath`·`speyercath`·`banquetinglon`·`coventrycath`·`oodi`·`whitney`·`foguang`·`hikone`·`anji`·`ananda`·`gwangan`·`incheonbridge`)과 보고서 `tools/sig/g10/`·`tools/sig/k11/`, 이전 `tools/sig/g9/`.
+- 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면.
+- 시간 예산 약 2시간. 완성한 것만 패치에.
