@@ -107,3 +107,13 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 참고 항목: Q35·Q36 최신(`aachencath`·`speyercath`·`banquetinglon`·`coventrycath`·`oodi`·`whitney`·`foguang`·`hikone`·`anji`·`ananda`·`gwangan`·`incheonbridge`)과 보고서 `tools/sig/g10/`·`tools/sig/k11/`, 이전 `tools/sig/g9/`.
 - 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면.
 - 시간 예산 약 2시간. 완성한 것만 패치에.
+
+## 13. G12 — Q41 (2026-12-15) 메모
+- 작업 폴더 `/home/claude/work/g12/<팀>/`, 패치 `/home/claude/work/g12/<팀>.js`, 보고서 `/home/claude/work/g12/<팀>_report.md` (3절 g6 경로를 g12로).
+- 렌더: `/home/claude/work/render.sh /home/claude/work/g12/<팀>.js <ids> thumb,eye,aerial,jiteye,jitaerial /home/claude/work/g12/<팀>/out/r1-` (prefix는 절대 경로). 서버 8861(PID 파일 /home/claude/work/srv.pid)은 건드리지 말 것.
+- 팀 A(유럽 근대): nng 신 국립미술관(베를린, 미스 — 8기둥 위 강철 격자 지붕 64.8 m 정사각·유리 홀·아래 기단 갤러리·조각 정원) · saynatsalo 세이나찰로 타운홀(알토 — 붉은 벽돌 ㄷ자+도서관 동, 들어 올린 잔디 마당, 높은 의회실 외쪽 지붕, 잔디 계단) · paimio 파이미오 요양원(알토 — 긴 흰 병동 바·발코니 테라스 층, 소나무 숲) · kolumba 콜룸바 미술관(줌터 — 성 콜룸바 교회 폐허 위 회색 벽돌, 구멍 벽돌 필터 벽, 성모 예배당)
+- 팀 B(현대 아이콘): via57 비아 57 웨스트(BIG — 허드슨강 쪽 낮고 반대 모서리가 높은 '쿼트스크레이퍼', 안마당) · aqua 아쿠아 타워(지니 갱 — 82층, 층마다 다른 물결 발코니 판, 아래 포디엄 옥상 정원) · maxxi MAXXI(자하 하디드 — 겹쳐 흐르는 콘크리트 갤러리 띠, 천창 핀, 옛 병영 건물) · greatcourt 대영박물관 그레이트 코트(포스터 — 신고전 사각 중정 위 유리 격자 지붕, 가운데 원통 열람실, 남쪽 열주 정면)
+- 팀 C(아시아): izumo 이즈모 대사(본전 1744 대사조 — 높은 기단·긴 계단·박공, 주변 배전·숲) · chandbaori 찬드 바오리(아바네리 — 13층 사각 계단 우물, 세 면 지그재그 계단, 북쪽 회랑 건물, 하르샤트 마타 사원) · taktsang 파로 탁상 사원(절벽 중턱 흰 벽·금빛 지붕 건물 무리, 절벽 높이·숲) · tokyostation 도쿄역 마루노우치 역사(1914 붉은 벽돌 335 m, 2012 복원 남·북 돔, 앞 광장·고층 빌딩)
+- 참고 항목: Q38·Q39 최신(`stvituspraha`·`charlesbridge`·`stockholmlib`·`torontocityhall`·`jantar`·`nyatapola`·`matsue`·`gyeonggijeon`·`koreauniv`·`tradetower`)과 보고서 `tools/sig/g11/`·`tools/sig/k12/`, 이전 `tools/sig/g10/`.
+- 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `for(const [x,z]…)` 안 변수 이름 충돌.
+- 시간 예산 약 2시간. 완성한 것만 패치에.
