@@ -117,3 +117,13 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 참고 항목: Q38·Q39 최신(`stvituspraha`·`charlesbridge`·`stockholmlib`·`torontocityhall`·`jantar`·`nyatapola`·`matsue`·`gyeonggijeon`·`koreauniv`·`tradetower`)과 보고서 `tools/sig/g11/`·`tools/sig/k12/`, 이전 `tools/sig/g10/`.
 - 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `for(const [x,z]…)` 안 변수 이름 충돌.
 - 시간 예산 약 2시간. 완성한 것만 패치에.
+
+## 14. G13 — Q44 (2026-12-18) 메모
+- 작업 폴더 `/home/claude/work/g13/<팀>/`, 패치 `/home/claude/work/g13/<팀>.js`, 보고서 `/home/claude/work/g13/<팀>_report.md` (3절 g6 경로를 g13으로).
+- 렌더: `/home/claude/work/render.sh /home/claude/work/g13/<팀>.js <ids> thumb,eye,aerial,jiteye,jitaerial /home/claude/work/g13/<팀>/out/r1-` (prefix는 절대 경로). 서버 8861(PID 파일 /home/claude/work/srv.pid)은 건드리지 말 것.
+- 팀 A(유럽 고전·근세): galleriamilano 갈레리아 비토리오 에마누엘레 2세(밀라노, 십자 유리 아케이드·팔각 유리 돔·두오모 광장 개선문 입구) · sangiorgiomag 산조르조 마조레 성당(베네치아, 팔라디오 흰 신전 정면 두 겹·돔·종탑, 섬·석호) · helsinkicathedral 헬싱키 대성당(엥겔, 그리스 십자 흰 몸체·녹색 가운데 돔+작은 돔 4·원로원 광장 계단) · escorialmad 엘 에스코리알(격자 평면 거대 사각·모서리 탑 4·가운데 바실리카 돔·회색 화강암)
+- 팀 B(유럽 현대 고층·주거): munchoslo 뭉크 미술관(오슬로, 위가 앞으로 꺾인 60 m 탑·타공 알루미늄 판) · derotterdam 데 로테르담(OMA, 세 탑이 엇갈려 쌓인 '수직 도시'·에라스뮈스 다리 옆) · 8house 8 하우스(BIG, 8자 블록·두 중정·한쪽 모서리 낮고 반대 높은 경사 지붕·자전거 경사로) · leadenhalllon 리든홀 빌딩(로저스, 경사 단면 '치즈 강판'·노란 코어 북쪽·메가 프레임)
+- 팀 C(아메리카·중국): montrealolymp 몬트리올 올림픽 경기장(타이유베르, 기울어진 탑 165 m·조개 모양 경기장) · woolworthny 울워스 빌딩(길버트, 네오고딕 탑·피라미드 꼭대기·U자 저층부) · pricetower 프라이스 타워(라이트, 19층 나무 줄기 코어·구리 판·사분면 캔틸레버) · guangzhouopera 광저우 오페라 하우스(하디드, 주강 옆 두 개의 '자갈' — 큰 극장 동·작은 동, 삼각 패널 외피)
+- 참고 항목: Q41·Q42 최신(`nng`·`saynatsalo`·`via57`·`aqua`·`greatcourt`·`tokyostation`·`izumo`·`lct`·`parkone`·`ifcseoul`·`kspodome`)과 보고서 `tools/sig/g12/`·`tools/sig/k13/`, 이전 `tools/sig/g11/`.
+- 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `geometry.applyQuaternion`은 이 three 번들에서 조용히 실패 → `applyMatrix4(makeRotationFromQuaternion)`.
+- 시간 예산 약 2시간. 완성한 것만 패치에.
