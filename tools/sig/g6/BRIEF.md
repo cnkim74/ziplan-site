@@ -127,3 +127,13 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 참고 항목: Q41·Q42 최신(`nng`·`saynatsalo`·`via57`·`aqua`·`greatcourt`·`tokyostation`·`izumo`·`lct`·`parkone`·`ifcseoul`·`kspodome`)과 보고서 `tools/sig/g12/`·`tools/sig/k13/`, 이전 `tools/sig/g11/`.
 - 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `geometry.applyQuaternion`은 이 three 번들에서 조용히 실패 → `applyMatrix4(makeRotationFromQuaternion)`.
 - 시간 예산 약 2시간. 완성한 것만 패치에.
+
+## 15. G14 — Q47 (2026-12-21) 메모
+- 작업 폴더 `/home/claude/work/g14/<팀>/`, 패치 `/home/claude/work/g14/<팀>.js`, 보고서 `/home/claude/work/g14/<팀>_report.md` (3절 g6 경로를 g14로).
+- 렌더: `/home/claude/work/render.sh /home/claude/work/g14/<팀>.js <ids> thumb,eye,aerial,jiteye,jitaerial /home/claude/work/g14/<팀>/out/r1-` (prefix는 절대 경로). 서버 8861(PID 파일 /home/claude/work/srv.pid)은 건드리지 말 것.
+- 팀 A(유럽 궁전·수도원·철골): winterpalace 겨울궁전(상트페테르부르크, 라스트렐리 — 네바강 쪽 긴 정면·청록 벽·흰 기둥 2단·지붕 위 조각, 안뜰, 궁전 광장 쪽 아치 입구) · blenheimoxf 블레넘 궁전(밴브러 — 대칭 바로크 본관·양쪽 날개 안뜰·탑 모양 지붕 장식, 앞 큰 마당·호수 다리) · crystalpalacelon 수정궁(팩스턴, 1851 하이드파크 원래 모습 — 철·유리 모듈 긴 몸체·가운데 둥근 볼트 트랜셉트, 안의 큰 나무) · thoronetabbey 르 토로네 수도원(시토회 — 낮은 석조 성당·사다리꼴 회랑·종탑, 숲 비탈)
+- 팀 B(근현대 공연장·미술관): royalfestival 로열 페스티벌 홀(런던 사우스뱅크 — 1964 템스 쪽 정면 개조 뒤 모습, 흰 벽·유리 띠·구리 곡면 지붕 홀) · nationaltheatrelon 영국 국립극장(래스던 — 겹친 콘크리트 테라스 판·플라이 타워 두 개, 템스강·워털루 다리) · newmuseum 뉴뮤지엄(SANAA — 엇갈려 쌓인 상자 7개·은색 익스팬디드 메탈 외피, 바워리가 도심 블록) · milwaukee 밀워키 미술관 콰드라치 관(칼라트라바 — 움직이는 날개 '부르크 브리즈 솔레이' 날개 편 모습·유리 리셉션 홀·보행 현수교, 미시간 호수)
+- 팀 C(아시아 신전·능·탑): brihadisvara 브리하디스와라 사원(탄자부르 — 약 66 m 피라미드 비마나·둥근 꼭대기돌, 난디 만다파, 고푸람 두 개, 회랑 마당) · meenakshi 미낙시 사원(마두라이 — 색칠한 고푸람 여러 개, 연꽃 연못, 담장 마당; 배치는 대표 고푸람 중심으로) · sunyatsen 중산릉(난징 — 쯔진산 비탈의 패방→능문→비정→392계단→제당, 파란 유리 기와·흰 벽, 숲) · kofukuji 고후쿠지(나라 — 오층탑 약 50 m·동금당·중금당, 나라 공원 사슴 잔디; 오층탑 2023~ 수리 중이면 원래 모습으로 짓고 주석)
+- 참고 항목: Q44·Q45 최신(`galleriamilano`·`sangiorgiomag`·`helsinkicathedral`·`escorialmad`·`munchoslo`·`derotterdam`·`leadenhalllon`·`montrealolymp`·`woolworthny`·`jukseoru`·`changuimun`·`seoulsquare`)과 보고서 `tools/sig/g13/`·`tools/sig/k14/`, 이전 `tools/sig/g12/`.
+- 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `geometry.applyQuaternion` 금지 → `applyMatrix4(makeRotationFromQuaternion)`, `K.M.people` 없음.
+- 시간 예산 약 2시간. 완성한 것만 패치에.
