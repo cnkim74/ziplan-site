@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:ZIPLAN 건축 공모·행사
 BEGIN:VEVENT
 UID:intl-cappadocia-teahouse@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:[마감] Cappadocia Oasis — 레드 밸리 찻집 설계
@@ -13,13 +13,13 @@ DESCRIPTION:카파도키아 괴레메의 높은 고원에 작은 찻집과
   쉼터\, 마당·정원\, 풍경을 향한 테라스를 짓는 국제 
  공모입니다. 등록 시기에 따라 참가비가 달라요. 제출 1
  2.22.\n원문: https://competitions.archi/competition/architecture-intern
- ational-contest-cappadocia-oasis/\n마지막 확인: 2026-12-19
+ ational-contest-cappadocia-oasis/\n마지막 확인: 2026-12-22
 URL:https://competitions.archi/competition/architecture-international-cont
  est-cappadocia-oasis/
 END:VEVENT
 BEGIN:VEVENT
 UID:hanok-design-14@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:[마감] 제14회 한옥 디자인 국제 공모전
@@ -28,12 +28,12 @@ DESCRIPTION:올해 주제는 '목구조의 확장' — 전통 나무 구
  다. 학생·일반 계획 부문과 지어진 건물을 내는 준공 
  부문이 따로 있어요. 신청서는 메일로\, 작품은 온라인
  으로 12.28 오후 6시까지.\n원문: https://linkareer.com/activity/3
- 58648\n마지막 확인: 2026-12-19
+ 58648\n마지막 확인: 2026-12-22
 URL:https://linkareer.com/activity/358648
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-drwngs@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] DRWNGS 건축 드로잉 공개 모집
@@ -41,13 +41,13 @@ DESCRIPTION:손그림·디지털 건축 드로잉을 모아 소개하는
  온라인 공개 모집입니다. 학교 과제 드로잉도 받아요. 
  게재처 표기 마감은 12.31이지만 사실상 상시 모집입니
  다.\n원문: https://competitions.archi/competition/drwngs-open-call-arc
- hitectural-drawings/\n마지막 확인: 2026-12-19
+ hitectural-drawings/\n마지막 확인: 2026-12-22
 URL:https://competitions.archi/competition/drwngs-open-call-architectural-
  drawings/
 END:VEVENT
 BEGIN:VEVENT
 UID:kibe-fusion-1@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:[마감] 제1회 KIBE 융합디자인 공모전
@@ -55,12 +55,12 @@ DESCRIPTION:건물로 들어서는 첫 순간\, 진입부를 새롭게 상
  상해 보라는 공모입니다. 조경·건축·도시·산림·디자
  인 전공 학생이 대상이고\, 접수는 12.28~12.31 오후 5시 나
  흘뿐이에요.\n원문: https://linkareer.com/activity/349309\n마지
- 막 확인: 2026-12-19
+ 막 확인: 2026-12-22
 URL:https://linkareer.com/activity/349309
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-urban-river-park@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:[마감] Urban River Reclamation Park — 버려진 도시 하천 
@@ -69,26 +69,26 @@ DESCRIPTION:빽빽한 도시 속 1~2km 하천 구간을 생태·홍수 대
  비·시민 쉼터가 함께하는 강변 공원으로 바꾸는 가상 
  대지 공모입니다. 등록은 1월 4일까지\, 작품 제출은 1월
   13일.\n원문: https://www.archiolcompetitions.com/competitions/urban_r
- iver_reclamation_park\n마지막 확인: 2026-12-19
+ iver_reclamation_park\n마지막 확인: 2026-12-22
 URL:https://www.archiolcompetitions.com/competitions/urban_river_reclamati
  on_park
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-architecture-of-play@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:[마감] The Architecture of Play 2026–2027 — 유치원 설계
 DESCRIPTION:3~6세 아이들이 노는 유치원을 놀이의 눈으로 
  다시 설계하는 공모예요. 등록 2027년 1월 5일\, 제출 1월 
  20일.\n원문: https://competitions.archi/competition/the-architecture-o
- f-play-2026-2027/\n마지막 확인: 2026-12-19
+ f-play-2026-2027/\n마지막 확인: 2026-12-22
 URL:https://competitions.archi/competition/the-architecture-of-play-2026-2
  027/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-digital-nomad-village@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:[마감] Digital Nomad Village — 디지털 노마드 마을
@@ -97,24 +97,24 @@ DESCRIPTION:몇 주에서 몇 달씩 머물며 일하는 사람들을 위
  집·함께 일하는 곳·마을 사람과 만나는 공간을 엮고\, 
  땅은 직접 골라 기후·문화·교통으로 이유를 대야 해요
  . 등록 1.19\, 제출 1.27.\n원문: https://competitions.archi/competit
- ion/digital-nomad-village/\n마지막 확인: 2026-12-19
+ ion/digital-nomad-village/\n마지막 확인: 2026-12-22
 URL:https://competitions.archi/competition/digital-nomad-village/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-museum-of-emotions-9@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:[마감] Museum of Emotions #9 — 감정의 박물관
 DESCRIPTION:감정을 주제로 한 작은 박물관을 상상하는 연
  례 아이디어 공모의 아홉 번째 회차예요. 등록 2027년 1
  월 21일\, 제출 2월 22일.\n원문: https://competitions.archi/compet
- ition/museum-of-emotions-9/\n마지막 확인: 2026-12-19
+ ition/museum-of-emotions-9/\n마지막 확인: 2026-12-22
 URL:https://competitions.archi/competition/museum-of-emotions-9/
 END:VEVENT
 BEGIN:VEVENT
 UID:jeongunjak-2026@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:[마감] 전국건축작품자랑 공모전 2026-2027 — 디지
@@ -124,12 +124,12 @@ DESCRIPTION:올해 학교 스튜디오에서 한 설계 과제를 그대
  고학년과 저학년으로 나눠 뽑고\, V-Ray·Enscape로 만든 작
  품엔 특별상이 따로 있어요. 12월 31일까지는 사전등록\,
   1월 1~26일은 일반등록입니다.\n원문: https://linkareer.com/ac
- tivity/369910\n마지막 확인: 2026-12-19
+ tivity/369910\n마지막 확인: 2026-12-22
 URL:https://linkareer.com/activity/369910
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-copenhagen-museum-pavilion@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:[마감] 코펜하겐 작은 박물관 파빌리온
@@ -137,12 +137,12 @@ DESCRIPTION:코펜하겐 도심에 150㎡ 이하의 작은 박물관 파
  빌리온을 짓는 공모입니다. 땅과 전시 주제를 직접 고
  르고\, 문턱 없는 동선·빛 조절·저탄소 시공을 담아야 
  해요. 등록 1.20\, 제출 1.30.\n원문: https://archibriefer.com/prod
- uct/small-museum-pavilion-copenhagen/\n마지막 확인: 2026-12-19
+ uct/small-museum-pavilion-copenhagen/\n마지막 확인: 2026-12-22
 URL:https://archibriefer.com/product/small-museum-pavilion-copenhagen/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-fdc-signal-pavilion@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:[마감] Signal — 아디스아바바 아프리카연합 앞 디
@@ -151,12 +151,26 @@ DESCRIPTION:아프리카연합 회의센터 앞 잔디밭에 아프리카
  의 디지털 미래를 보여 주고 사람을 모으는 파빌리온을
   제안하는 아이디어 공모예요. 등록은 1월 31일\, 작품 
  제출은 3월 31일까지.\n원문: https://www.fdc-hyve.com/competition
- \n마지막 확인: 2026-12-19
+ \n마지막 확인: 2026-12-22
 URL:https://www.fdc-hyve.com/competition
 END:VEVENT
 BEGIN:VEVENT
+UID:mnua-preview@ziplan
+DTSTAMP:20261221T230728Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270201
+SUMMARY:미리 만나는 국립도시건축박물관
+DESCRIPTION:2027년 세종에 문을 여는 국립도시건축박물관을
+  미리 보여 주는 사전 전시예요. 1960년대 국민주택 표준
+ 설계 자료\, 번동 주공아파트·슬래브주택 모형\, 박물
+ 관 7m 모형과 청계천~숭례문 18m 도시 모형이 나와요. 관
+ 람 무료\, 월요일·1월 1일 휴관.\n원문: https://supple.kr/news
+ /cmxl7hrxnv1kkvrxhemjqskcj\n마지막 확인: 2026-12-22
+URL:https://supple.kr/news/cmxl7hrxnv1kkvrxhemjqskcj
+END:VEVENT
+BEGIN:VEVENT
 UID:lotte-design-challenge-2027@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:[마감] LOTTE Design Challenge 2027 — 공간 디자인 포함 5
@@ -165,12 +179,12 @@ DESCRIPTION:롯데 계열사가 낸 과제 중 하나를 골라 푸는 한
  일 대학생 디자인 공모예요. 롯데호텔·리조트\, 롯데리
  아\, 롯데마트가 공간 디자인 과제를 냅니다. 접수는 1
  월 18일부터 2월 3일 오후 6시까지.\n원문: https://www.lottede
- signchallenge.com/\n마지막 확인: 2026-12-19
+ signchallenge.com/\n마지막 확인: 2026-12-22
 URL:https://www.lottedesignchallenge.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-sky-to-moon@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:[마감] SKY TO MOON — 하늘과 달 사이 건축 아이디어 
@@ -180,12 +194,12 @@ DESCRIPTION:땅을 떠나 하늘과 달을 향하는 공간을 상상해
  인이나 팀으로 낼 수 있고\, 등록과 제출이 같은 날 마
  감됩니다. 참가비는 빨리 낼수록 싸요(12.18까지 조기 등
  록).\n원문: https://competitions.archi/competition/sky-to-moon-competi
- tion/\n마지막 확인: 2026-12-19
+ tion/\n마지막 확인: 2026-12-22
 URL:https://competitions.archi/competition/sky-to-moon-competition/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-memory-stations-2026@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:[마감] MEMORY STATIONS 2026 — 일상 공간을 기억의 정
@@ -195,12 +209,12 @@ DESCRIPTION:평범한 도시 공간에 빛·소리·재료·움직임을
  을 제안하는 공모예요. 대지는 직접 고르고\, 제출 창구
  는 12.15에 열려 2.15(런던 시간 밤 11:59)까지.\n원문: https:/
  /competitions.archi/competition/memory-stations-2026/\n마지막 확인: 
- 2026-12-19
+ 2026-12-22
 URL:https://competitions.archi/competition/memory-stations-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-amazon-river-dwellers@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:[마감] Amazon River Dwellers — 아마존 강가 마을의 집
@@ -209,13 +223,13 @@ DESCRIPTION:해마다 물이 불었다 빠지는 아마존 강가 마을
  안하는 국제 아이디어 공모예요. 등록은 시기별로 참가
  비가 오르고(12.20·1.17 기준) 2.14에 닫히며\, 작품 제출은
   2.17.\n원문: https://www.youngarchitectscompetitions.com/open-competit
- ions/amazon-river-dwellers\n마지막 확인: 2026-12-19
+ ions/amazon-river-dwellers\n마지막 확인: 2026-12-22
 URL:https://www.youngarchitectscompetitions.com/open-competitions/amazon-r
  iver-dwellers
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-porto-riverside-library@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
 SUMMARY:[마감] Riverside Community Library — 포르투 강가 동네 
@@ -226,13 +240,13 @@ DESCRIPTION:포르투 도우루강 둔치에 바닥 면적 250㎡ 이하
  록실을 담고\, 경사 지형과 햇빛·소리 나누기를 풀어야
   해요. 등록 2.23\, A1 한 장 제출 2.28.\n원문: https://competiti
  ons.archi/competition/riverside-community-library-porto-portugal/\n마지
- 막 확인: 2026-12-19
+ 막 확인: 2026-12-22
 URL:https://competitions.archi/competition/riverside-community-library-por
  to-portugal/
 END:VEVENT
 BEGIN:VEVENT
 UID:sca-big-ex@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20270301
 SUMMARY:BIG 기획전 「머티리얼리즘(MATERIALISM)」
@@ -240,24 +254,24 @@ DESCRIPTION:덴마크 건축그룹 BIG의 작업을 국내에서 처음
  모아 보여 주는 기획전이에요. 서울도시건축전시관 지
  하 2·3층\, 관람 무료이고 토요일은 밤 9시까지 열려요(
  월요일 휴관).\n원문: https://mediahub.seoul.go.kr/archives/2019950
- \n마지막 확인: 2026-12-19
+ \n마지막 확인: 2026-12-22
 URL:https://mediahub.seoul.go.kr/archives/2019950
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-living-markets@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] Living Markets 아이디어 공모
 DESCRIPTION:사람과 물건이 오가는 시장을 살아 있는 공공 
  공간으로 다시 디자인하는 국제 아이디어 공모입니다.\
  n원문: https://competitions.archi/competition/living-markets-competitio
- n/\n마지막 확인: 2026-12-19
+ n/\n마지막 확인: 2026-12-22
 URL:https://competitions.archi/competition/living-markets-competition/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-bath-in-the-lake@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:[마감] The Bath in the Lake — 호수 풍경 속 욕실
@@ -265,12 +279,12 @@ DESCRIPTION:물·바위·숲이 이미 완성된 풍경 안에 욕실 하
  나를 놓는다면 어떻게 드러내거나 숨길지 묻는 아이디
  어 공모입니다. 작은 프로그램이라 한 장짜리 개념 작
  업으로 도전하기 좋아요.\n원문: https://www.madebyprojects.com
- /en/contests/el-bano-en-el-lago\n마지막 확인: 2026-12-19
+ /en/contests/el-bano-en-el-lago\n마지막 확인: 2026-12-22
 URL:https://www.madebyprojects.com/en/contests/el-bano-en-el-lago
 END:VEVENT
 BEGIN:VEVENT
 UID:sca-prebiennale-6@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20270301
 SUMMARY:제6회 서울도시건축비엔날레 프리비엔날레
@@ -281,12 +295,27 @@ DESCRIPTION:서울비엔날레 10주년 기념전 「서울\, 도시건축
  외 건축가와 시민이 만나는 자리가 다섯 번 잡혀 있어
  요(날짜는 따로 공지). 토요일은 밤 9시까지 열고 월요
  일은 쉽니다.\n원문: https://mediahub.seoul.go.kr/archives/2020302\
- n마지막 확인: 2026-12-19
+ n마지막 확인: 2026-12-22
 URL:https://mediahub.seoul.go.kr/archives/2020302
 END:VEVENT
 BEGIN:VEVENT
+UID:intl-fassa-bortolo-17@ziplan
+DTSTAMP:20261221T230728Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:[마감] Fassa Bortolo 국제 지속가능 건축상 (17회)
+DESCRIPTION:최근 5년 안에 완공한 작품 가운데 오래 쓰고 
+ 고쳐 쓰기 좋은 지속가능 건축을 뽑는 국제상이에요. 
+ 신축·리노베이션·도시·조경 모두 낼 수 있어요. 등록 
+ 3월 4일\, 제출 4월 7일.\n원문: https://competitions.archi/competi
+ tion/fassa-bortolo-international-award-for-sustainable-architecture\n마
+ 지막 확인: 2026-12-22
+URL:https://competitions.archi/competition/fassa-bortolo-international-awa
+ rd-for-sustainable-architecture
+END:VEVENT
+BEGIN:VEVENT
 UID:intl-evolo-2027@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:[마감] eVolo 2027 스카이스크래퍼 공모
@@ -294,12 +323,12 @@ DESCRIPTION:땅·용도·크기 제한 없이 고층 건물을 새롭게
  상상하는 오래된 국제 아이디어 공모입니다. 12.8까지 
  조기 등록(135달러)\, 이후 2.23까지 175달러. 제출 3.9(미 
  동부시).\n원문: https://www.evolo.us/registration-2027-skyscraper-co
- mpetition/\n마지막 확인: 2026-12-19
+ mpetition/\n마지막 확인: 2026-12-22
 URL:https://www.evolo.us/registration-2027-skyscraper-competition/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-excellence-awards-2027@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:[마감] International Excellence Awards 2027 — 지은 작품·
@@ -309,12 +338,12 @@ DESCRIPTION:최근 7년 안에 완성한 작품이라면 지어진 건물
  로그램이에요. 건축·실내·조경 등 여러 부문을 점수로
   평가합니다. 등록 단계별로 참가비가 오르고 마지막 
  등록 3.16\, 작품 제출 3.19.\n원문: https://designskill.org/intern
- ational-excellence-awards/\n마지막 확인: 2026-12-19
+ ational-excellence-awards/\n마지막 확인: 2026-12-22
 URL:https://designskill.org/international-excellence-awards/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-helsinki-waterfront-pavilion@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:[마감] Waterfront Relaxation Pavilion — 헬싱키 물가 쉼
@@ -324,13 +353,13 @@ DESCRIPTION:헬싱키 바닷가에 사계절 쉴 수 있는 120㎡ 이하
  데크·불 쬐는 자리·바람막이 현관·장애인 화장실을 
  담아야 해요. 등록은 3.20\, A1 한 장 제출은 3.31까지.\n원
  문: https://competitions.archi/competition/waterfront-relaxation-pavilio
- n-helsinki-finland/\n마지막 확인: 2026-12-19
+ n-helsinki-finland/\n마지막 확인: 2026-12-22
 URL:https://competitions.archi/competition/waterfront-relaxation-pavilion-
  helsinki-finland/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-brugnera-futura@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:[마감] BRUGNERA FUTURA — 옛 공장 터를 새 동네로
@@ -339,13 +368,13 @@ DESCRIPTION:이탈리아 북동부의 옛 산업 부지를 캠퍼스·강
  공모예요. 1단계는 A1 2장으로 3.26 제출(등록도 이날 마
  감)\, 결선 5팀이 5.21에 2단계를 냅니다.\n원문: https://www.
  terravivacompetitions.com/brugnera-futura-competition-2026/\n마지막 
- 확인: 2026-12-19
+ 확인: 2026-12-22
 URL:https://www.terravivacompetitions.com/brugnera-futura-competition-2026
  /
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-cut-prize-2027@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:[마감] CUT Prize 2027 — AI 건축 영상 공모
@@ -353,13 +382,13 @@ DESCRIPTION:AI 도구로 만든 건축 영상(짧은 필름)을 받는 국
  제 공모예요. 학생과 설계 사무소 모두 낼 수 있고\, 등
  록은 3월 31일\, 영상 제출은 4월 16일까지입니다.\n원문: 
  https://competitions.archi/competition/cut-prize-2027-international-ai-ar
- chitecture-film-prize/\n마지막 확인: 2026-12-19
+ chitecture-film-prize/\n마지막 확인: 2026-12-22
 URL:https://competitions.archi/competition/cut-prize-2027-international-ai
  -architecture-film-prize/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-funes-house@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:[마감] Funes House — 두 번에 나눠 짓는 가족 주택
@@ -369,12 +398,12 @@ DESCRIPTION:로사리오 근교 주택가의 긴 필지에\, 젊은 부부
   생활을 일상의 일부로 다루는 게 핵심입니다. 등록 시
  기별로 참가비가 오르고(1.29·3.26 기준)\, 제출 4.30.\n원
  문: https://www.terravivacompetitions.com/funes-house-competition-2026/\
- n마지막 확인: 2026-12-19
+ n마지막 확인: 2026-12-22
 URL:https://www.terravivacompetitions.com/funes-house-competition-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-dzepane-fortress@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:[마감] Dzepane Fortress — 오스만 요새 탄약고를 동네
@@ -385,13 +414,13 @@ DESCRIPTION:비톨라의 옛 오스만 군사 단지 안\, 쓰지 않는
  생 설계가 핵심이고\, 정해진 프로그램은 없습니다. 등
  록 시기별로 참가비가 오르고(2.26·4.23 기준)\, 제출 5.21.
  \n원문: https://www.terravivacompetitions.com/dzepane-fortress-competit
- ion-2026/\n마지막 확인: 2026-12-19
+ ion-2026/\n마지막 확인: 2026-12-22
 URL:https://www.terravivacompetitions.com/dzepane-fortress-competition-202
  6/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-microhome-2027@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:[마감] MICROHOME 2027 — 25㎡ 오프그리드 모듈 주택
@@ -400,12 +429,12 @@ DESCRIPTION:젊은 부부를 위한 25㎡ 이하의 오프그리드 모듈
  모예요. 지속 가능성을 중시하고\, A2 가로 한 장으로 냅
  니다. 등록 마감 기준이며 작품 제출은 2027.7.21.\n원문: h
  ttps://architecturecompetitions.com/microhome2027/\n마지막 확인: 202
- 6-12-19
+ 6-12-22
 URL:https://architecturecompetitions.com/microhome2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-pardubice-vip-lounge@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:[마감] 세계 최대 하키 경기장 VIP 라운지 실내 설
@@ -413,12 +442,12 @@ SUMMARY:[마감] 세계 최대 하키 경기장 VIP 라운지 실내 설
 DESCRIPTION:체코 파르두비체에 짓는 새 다목적 아레나 4층 
  VIP 라운지의 실내를 구상하는 학생 공모입니다. 경기장
  의 정체성과 손님 서비스를 함께 풀어야 해요.\n원문: ht
- tps://www.inspireli.com/mhap\n마지막 확인: 2026-12-19
+ tps://www.inspireli.com/mhap\n마지막 확인: 2026-12-22
 URL:https://www.inspireli.com/mhap
 END:VEVENT
 BEGIN:VEVENT
 UID:intl-baranivka-ukraine@ziplan
-DTSTAMP:20261221T191716Z
+DTSTAMP:20261221T230728Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:[마감] BRN 바라니우카 — 우크라이나 농촌 마을의 
@@ -428,7 +457,7 @@ DESCRIPTION:우크라이나 바라니우카의 30헥타르 땅에 집·공
  묶어 제안하는 공모예요. 전체 마스터플랜\, 아홉 구역 
  중 하나\, 건축 요소 하나 가운데 골라 낼 수 있어요. 작
  품은 우크라이나에 무상으로 기증됩니다.\n원문: https://
- www.inspireli.com/baranivka\n마지막 확인: 2026-12-19
+ www.inspireli.com/baranivka\n마지막 확인: 2026-12-22
 URL:https://www.inspireli.com/baranivka
 END:VEVENT
 END:VCALENDAR
