@@ -137,3 +137,13 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 참고 항목: Q44·Q45 최신(`galleriamilano`·`sangiorgiomag`·`helsinkicathedral`·`escorialmad`·`munchoslo`·`derotterdam`·`leadenhalllon`·`montrealolymp`·`woolworthny`·`jukseoru`·`changuimun`·`seoulsquare`)과 보고서 `tools/sig/g13/`·`tools/sig/k14/`, 이전 `tools/sig/g12/`.
 - 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `geometry.applyQuaternion` 금지 → `applyMatrix4(makeRotationFromQuaternion)`, `K.M.people` 없음.
 - 시간 예산 약 2시간. 완성한 것만 패치에.
+
+## 16. G15 — Q50 (2026-12-24) 메모
+- 작업 폴더 `/home/claude/work/g15/<팀>/`, 패치 `/home/claude/work/g15/<팀>.js`, 보고서 `/home/claude/work/g15/<팀>_report.md` (3절 g6 경로를 g15로).
+- 렌더: `/home/claude/work/render.sh /home/claude/work/g15/<팀>.js <ids> thumb,eye,aerial,jiteye,jitaerial /home/claude/work/g15/<팀>/out/r1-` (prefix는 절대 경로). 서버 8861(PID 파일 /home/claude/work/srv.pid)은 건드리지 말 것.
+- 팀 A(유럽 바로크·중세·목조): wurzburgres 뷔르츠부르크 레지덴츠(노이만 — ㄷ자 큰 궁전·명예의 안뜰 쪽 정면·가운데 파빌리온, 앞 광장) · melkabbey 멜크 수도원(프란타우어 — 도나우강 위 바위 언덕, 노란·흰 긴 몸체, 쌍탑+돔 교회, 강 쪽 테라스·두 날개) · santiagocath 산티아고 데 콤포스텔라 대성당(오브라도이로 정면의 바로크 쌍탑·가운데 높은 정면, 오브라도이로 광장, 로마네스크 몸체·교차부 탑) · kizhipogost 키지 포고스트(변모 교회 22개 양파 지붕 목조, 전구 교회 9돔, 종탑, 나무 울타리, 오네가 호수 섬 풀밭)
+- 팀 B(근현대 유럽): olympiamuc 뮌헨 올림픽 경기장(베니슈·프라이 오토 — 반투명 케이블망 텐트 지붕이 경기장·홀·수영장 위로 이어짐, 돛대, 언덕·호수; 경기장 중심으로 지붕 한 덩어리 이상) · chilehaushh 칠레하우스(회거 — 뱃머리 같은 뾰족한 동쪽 모서리, 짙은 벽돌 세로 줄, 위층 셋백, 길이 건물 아래로 지남) · palaumusica 카탈루냐 음악당(도메네크 — 모서리 모자이크 기둥·조각군, 붉은 벽돌·타일, 좁은 골목 블록; 안 스테인드글라스 천창은 층 펼치기·단면으로 가능하면) · kiasmahel 키아스마(스티븐 홀 — 곡면으로 휜 아연·알루미늄 지붕 몸체와 직육면체 몸체가 엇갈림, 유리 북쪽 끝, 만네르헤이민 동상 옆 광장)
+- 팀 C(아시아·중동·아메리카): kailasa 카일라사 사원(엘로라 — 바위를 위에서 깎아 낸 사원·주변 절벽 벽·다층 비마나·코끼리 기단·난디 만다파·두 기둥(드바자스탐바)) · siosepol 시오세폴(이스파한 — 33 아치 2층 벽돌 다리 약 298 m, 자얀데강, 물이 마른 때가 많음을 주석) · cadetchapel 미 공군사관학교 생도 예배당(넷시/SOM — 알루미늄 사면체 17개 첨탑 열, 사이 색유리 띠, 산 배경 대지) · bellasartes 멕시코 예술궁전(보아리·마리스칼 — 흰 대리석 몸체·주황/노란 타일 돔 겹, 알라메다 공원 앞)
+- 참고 항목: Q47·Q48 최신(`winterpalace`·`blenheimoxf`·`crystalpalacelon`·`royalfestival`·`newmuseum`·`brihadisvara`·`kofukuji`·`gyeongpodae`·`jangchung`·`gttower`)과 보고서 `tools/sig/g14/`·`tools/sig/k15/`, 이전 `tools/sig/g13/`.
+- 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `geometry.applyQuaternion` 금지 → `applyMatrix4(makeRotationFromQuaternion)`, `K.M.people` 없음.
+- 시간 예산 약 2시간. 완성한 것만 패치에.
