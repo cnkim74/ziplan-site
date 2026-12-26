@@ -147,3 +147,13 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 참고 항목: Q47·Q48 최신(`winterpalace`·`blenheimoxf`·`crystalpalacelon`·`royalfestival`·`newmuseum`·`brihadisvara`·`kofukuji`·`gyeongpodae`·`jangchung`·`gttower`)과 보고서 `tools/sig/g14/`·`tools/sig/k15/`, 이전 `tools/sig/g13/`.
 - 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `geometry.applyQuaternion` 금지 → `applyMatrix4(makeRotationFromQuaternion)`, `K.M.people` 없음.
 - 시간 예산 약 2시간. 완성한 것만 패치에.
+
+## 17. G16 — Q53 (2026-12-27) 메모
+- 작업 폴더 `/home/claude/work/g16/<팀>/`, 패치 `/home/claude/work/g16/<팀>.js`, 보고서 `/home/claude/work/g16/<팀>_report.md` (3절 g6 경로를 g16으로).
+- 렌더: `/home/claude/work/render.sh /home/claude/work/g16/<팀>.js <ids> thumb,eye,aerial,jiteye,jitaerial /home/claude/work/g16/<팀>/out/r1-` (prefix는 절대 경로). 서버 8861(PID 파일 /home/claude/work/srv.pid)은 건드리지 말 것.
+- 팀 A(유럽 현대·절벽 수도원): depotboijmans 데포 보이만스(MVRDV — 지름 약 60 m 거울 유리 그릇, 위가 넓어지는 원통, 옥상 숲·전망대, 무세윰파르크) · pompidoumetz 퐁피두 메스(반 시게루 — 육각 나무 격자 큰 지붕·흰 막, 세 개의 긴 전시 튜브가 지붕을 뚫고 나옴, 가운데 첨탑 77 m) · artsciences 발렌시아 예술과학도시(칼라트라바 — 대표로 레미스페릭(눈꺼풀 모양 아이맥스 돔+물 연못) 중심, 옆에 소피아 왕비 예술궁전·과학박물관 일부를 줄여서) · meteora 메테오라 수도원(대표로 대메테오론 — 사암 기둥 바위 꼭대기 수도원, 붉은 기와 지붕, 주변 바위 기둥 몇 개)
+- 팀 B(중동·아시아): futuremuseum 미래 박물관(두바이 — 스테인리스 토러스 고리·아랍 서체 창, 녹색 언덕 기단, 셰이크 자이드 로드) · galaxysoho 갤럭시 소호(하디드 — 흰 띠 둘린 둥근 동 4개·이어지는 다리, 가운데 협곡 같은 마당) · harbinopera 하얼빈 대극원(MAD — 흰 알루미늄 판 흐르는 덩어리, 습지·물, 위로 올라가는 길) · fatehpur 파테푸르 시크리(붉은 사암 — 대표로 판치 마할 5단 정자 + 디완이카스 + 마당; 불란드 다르와자는 거리상 빼도 됨)
+- 팀 C(아메리카): satelite 사텔리테 탑(바라간·괴리츠 — 색이 다른 삼각 기둥 탑 5개, 가장 큰 것 52 m, 고속도로 사이 섬) · copan 코판 빌딩(니마이어 — 물결 S자 판상 38층, 수평 차양 루버 줄, 상파울루 도심) · thebroad 더 브로드(DS+R — 흰 '베일' 구멍 외피 상자, 들린 모서리 입구, 그랜드 애비뉴, 옆 디즈니 홀은 BSIG에 있으니 배경 덩어리만) · teatrocolon 콜론 극장(부에노스아이레스 — 절충주의 석조 정면·말굽 객석, 7월 9일 대로 쪽 뒷면은 생략 가능, 블록 전체)
+- 참고 항목: Q50·Q51 최신(`wurzburgres`·`melkabbey`·`olympiamuc`·`chilehaushh`·`palaumusica`·`kiasmahel`·`kailasa`·`siosepol`·`cadetchapel`·`bellasartes`·`lvmaison`·`lgtwin`·`urbanhive`)과 보고서 `tools/sig/g15/`·`tools/sig/k16/`, 이전 `tools/sig/g14/`.
+- 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `geometry.applyQuaternion` 금지 → `applyMatrix4(makeRotationFromQuaternion)`, `K.M.people` 없음.
+- 시간 예산 약 2시간. 완성한 것만 패치에.
