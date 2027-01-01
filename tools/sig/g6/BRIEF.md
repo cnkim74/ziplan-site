@@ -48,7 +48,7 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 컨테이너 메모리 7GB — 렌더는 반드시 render.sh로만.
 
 ## 6. 이번 차례(G6) 공통 메모
-- 렌더 래퍼: `/home/claude/work/render.sh <patch> <ids> <views> <out-prefix>` (서버 8861 이미 떠 있음, 브라우저 동시 2개 — 다른 팀과 줄을 선다).
+- 렌더 래퍼: `bash /home/claude/ziplan-site/tools/sig/render.sh <patch> <ids> <views> <out-prefix>` (서버 8861 이미 떠 있음, 브라우저 동시 2개 — 다른 팀과 줄을 선다).
 - 시간 제한: 전체 약 2시간 안에 끝낼 것. 4채 모두 완성 못 하면 완성한 것만 패치에 넣고 보고서에 남은 것을 적어라(반쯤 된 항목은 넣지 말 것).
 - 정면 +z, 건물 하나가 화면 중심. 주변 맥락(광장·도시 블록·숲·물)은 K.life에, 건물보다 튀지 않게.
 - 숫자로 시작하는 id는 없음. id는 아래 지정한 것 그대로(이미 BLD에 있는 id).
@@ -165,5 +165,15 @@ WebSearch/WebFetch(또는 web-fetch 에이전트)로 실제 자료를 찾아 치
 - 팀 B(근현대 유럽): bmwweltmuc BMW 벨트(쿱 힘멜블라우 — 큰 구름 지붕·이중 원뿔, 옆 BMW 본사 '네 기둥' 타워·박물관 그릇은 배경 덩어리) · mercedesmuseum 메르세데스-벤츠 박물관(UN 스튜디오 — 세잎(클로버) 평면 이중 나선, 띠창, 은색 금속) · goetheanum 괴테아눔(슈타이너 — 각진 곡면 노출 콘크리트 큰 몸체, 서쪽 정면, 언덕 위) · steinhofkirche 슈타인호프 교회(오토 바그너 — 흰 대리석 판·금빛 돔, 정면 종탑 두 개·천사상, 언덕 위 병원 단지 축)
 - 팀 C(아시아·아프리카): mplus M+(헤르조그 & 드 뫼롱 — 들어 올린 가로 기단 + 세로 판 타워(T자 뒤집은 모양), 녹색 테라코타 루버, 서구룡 해변) · taichung 타이중 국립가극원(이토 도요 — 곡면 동굴 '캐티너리' 벽, 흰 상자 외곽 유리 개구부, 앞 물·정원) · nikko 닛코 도쇼구(요메이몬 흰·금 장식 문, 가라몬, 본전, 오층탑, 삼나무 숲 계단) · yamoussoukro 평화의 성모 대성당(돔·열주 — 성 베드로 대성당을 닮은 큰 돔, 둥근 열주 광장, 넓은 광장)
 - 참고 항목: Q53·Q54 최신(`depotboijmans`·`pompidoumetz`·`artsciences`·`meteora`·`futuremuseum`·`galaxysoho`·`fatehpur`·`thebroad`·`teatrocolon`·`chilehaushh`·`stpeters`·`kofukuji`·`bexco`)과 보고서 `tools/sig/g16/`·`tools/sig/k17/`, 이전 `tools/sig/g15/`.
+- 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `geometry.applyQuaternion` 금지 → `applyMatrix4(makeRotationFromQuaternion)`, `K.M.people` 없음.
+- 시간 예산 약 2시간. 완성한 것만 패치에.
+
+## 19. G18 — Q59 (2027-01-02) 메모
+- 작업 폴더 `/home/claude/work/g18/<팀>/`, 패치 `/home/claude/work/g18/<팀>.js`, 보고서 `/home/claude/work/g18/<팀>_report.md` (3절 g6 경로를 g18로).
+- 렌더: `bash /home/claude/ziplan-site/tools/sig/render.sh /home/claude/work/g18/<팀>.js <ids> thumb,eye,aerial,jiteye,jitaerial /home/claude/work/g18/<팀>/out/r1-` (prefix는 절대 경로). 서버 8861(PID 파일 /home/claude/work/srv.pid)은 건드리지 말 것.
+- 팀 A(유럽 르네상스·신고전·절충): uffizi 우피치 미술관(바사리 — 아르노강으로 열린 긴 U자 두 날개, 1층 도리스 회랑 로지아, 강 쪽 아치 세 개 짧은 날개, 옆 베키오 궁·바사리 회랑 일부는 배경) · novella 산타 마리아 노벨라 성당(알베르티 흰·녹색 대리석 정면 — 소용돌이 장식 볼루트·박공, 종탑, 앞 광장) · customhousedub 더블린 세관(갠던 — 리피강 북쪽, 긴 신고전 정면·가운데 포르티코·녹청 구리 돔 탑, 강가 부두) · plazaespana 세비야 스페인 광장(아니발 곤살레스 — 반원 건물·양 끝 높은 탑 둘, 운하와 다리 넷, 타일 벤치, 마리아 루이사 공원)
+- 팀 B(현대 곡면·해체): vadundee V&A 던디(쿠마 겐고 — 기울어진 콘크리트 판 띠를 겹친 두 뒤집힌 피라미드 같은 덩어리, 가운데 통로 아치, 테이 강 물가) · aquatics 런던 아쿠아틱스 센터(하디드 — 파도 같은 큰 곡면 지붕, 올림픽 공원; 2012 임시 관람석 날개는 빼고 지금 모습) · romcrystal 로열 온타리오 박물관 크리스털(리베스킨트 — 옛 석조 박물관에 박힌 각진 알루미늄·유리 결정 덩어리, 블루어 거리) · museumtomorrow 내일의 박물관(칼라트라바 — 바다로 뻗은 긴 덩어리 위 움직이는 지붕 날개, 반사 연못, 마우아 광장)
+- 팀 C(중동·아시아·오세아니아): samarra 사마라 대모스크(말위야 나선 미나렛 약 52 m, 큰 벽돌 담장 직사각형·둥근 부벽, 안마당) · shrinebook 성서의 전당(흰 타일 쌍곡 돔과 마주한 검은 현무암 벽, 물 반사, 이스라엘 박물관 안) · tjibaou 장마리 치바우 문화센터(렌조 피아노 — 카누 모양 나무 '케이스' 10개, 높이 20~28 m 곡면 나무 갈빗대·루버, 곶·라군·숲) · npm 국립고궁박물원(타이베이 — 중국 궁전식 본관·녹색 유리 기와 지붕, 긴 계단과 패방, 산 배경)
+- 참고 항목: Q56·Q57 최신(`burgoscath`·`campidoglio`·`diocletian`·`pena`·`bmwweltmuc`·`mercedesmuseum`·`goetheanum`·`mplus`·`taichung`·`nikko`·`yamoussoukro`·`nmmk`·`ecorium`)과 보고서 `tools/sig/g17/`·`tools/sig/k18/`, 이전 `tools/sig/g16/`.
 - 주의: TDZ(같은 이름 반복 변수), 줄 머리 공백 1칸(` id:{dims`), 원점 기본 나무(렌더러가 원점에 한 그루 넣음 — 원점이 마당이면 build 첫머리에서 숨김), 헬퍼 사본 첫 줄(`const T=K.T; …`) 빠뜨리면 빈 화면, `geometry.applyQuaternion` 금지 → `applyMatrix4(makeRotationFromQuaternion)`, `K.M.people` 없음.
 - 시간 예산 약 2시간. 완성한 것만 패치에.
